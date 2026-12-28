@@ -1,0 +1,1903 @@
+# ID, English. See tools/text.py for the notation, tools/build.py for the IDs
+2ec16b14	Obtained an item.
+30791a17	{i000}Used {i000}.
+4aba637d	Mission failed
+aba8f3a9	Mission failed|One of Lebia's support skills may hold the key to saving Katsumi...
+f05f5fec	Weapons Status    Map   Settings
+e789397c	{C2}Sword Emperor Zesso (melee): {c0}|I'm the only one who can really handle it.
+3171f100	{C2}Sword King Grosspolliner (melee): {c0}Bound|to me by blood. I can feel its power!
+3b05d026	{C1}Gigelph Plate (ranged): {c0}Holds my|father's will and amplifies magic power.
+4fc5f0f7	{C1}Talisman of Byakko (ranged): {c0}Great on|machines. The skill needs charging first.
+88594b74	{C1}Talisman of Seiryu (ranged): {c0}Works on|any element. The skill needs charging.
+f54cd5ea	{C1}Talisman of Genbu (ranged): {c0}Spirit comes|back fast. The skill needs charging.
+7797ddcc	{C1}Talisman of Suzaku (ranged): {c0}Great on|Lucifer Hawks. The skill needs charging.
+aec666aa	{C1}Wakamizu (ranged): {c0}Holy water that wards|off demons. No effect on machines.
+adc97c79	{C1}Graviton Launcher (ranged): {c0}Super power{!!}|But so heavy you can't move with it.
+679d7767	{C1}Graviton (ranged): {c0}My standard weapon.|Big punch! Works on Lucifer Hawks, too.
+e262511c	{C1}Hand Blaster, Type D (ranged): {c0}|A blaster set up for Lucifer Hawks.
+b3ce349d	{C1}Hand Blaster (ranged): {c0}Standard at AMP,|...but I'd rather have my Graviton.
+5e3a139a	{C1}Graviton (ranged): {c0}Tuned for me, with|less recoil. It's less powerful, though.
+a4c64de0	{C1}Hand Blaster, Type D (ranged): {c0}|Uses twice the energy, but packs a punch.
+2ec962ef	{C1}Hand Blaster (ranged): {c0}Standard at AMP.|Type D mode is for Lucifer Hawks.
+6970c02a	{C6}Explosive Amulet (melee/ranged): {c0}|I only have so many of these.
+23f824e1	{C6}Thunder Amulet (melee/ranged): {c0}|I only have so many of these, you know.
+078b42cc	{C2}White Tiger-Blade (melee): {c0}A Yamigumo|treasure, with the White Tiger's power.
+3c3b9b4a	{C2}Sacred "{c2}Kirin{C2}" Blade (melee): {c0}|A short sword with the Kirin's power.
+b0760e05	{C2}Protective Dagger (melee): {c0}|A short blade I always carry with me.
+c975a21b	{C2}Sonic Blade (melee): {c0}Its ultrasonic|edge cuts enemies to pieces.
+58ee36d2	{C2}Dagger (melee): {c0}My mother's...|It's all I have left of her.
+4f37bb43	{C2}Stun Stick (melee): {c0}A riot baton. High|voltage that leaves the target numb.
+e9a01bb1	{C2}Blast Knuckle (melee): {c0}Blasts 'em away!|...Kinda risky for the user, too, though.
+4f9fc40e	{C2}Stun Knuckle (melee): {c0}|Numbs the enemy with one hell of a shock!
+ee4335a1	{C2}Power Assist (melee): {c0}|Attack power up! Sends 'em flying, easy{!!}
+34c987d0	{C2}Bare hands (melee): {c0}|Pretty much deadly weapons, even so.
+17f50b45	[ Phantom Zone ]
+422d654a	[ Unused Map 4 ]
+e52cf98b	[ Unused Map 3 ]
+529af3ec	[ Logic Space  ]
+dd716684	[ Tunnels B5 ]
+7c81a27b	[ Tunnels B4 ]
+8d466225	[ Tunnels B3 ]
+63994dad	[ Tunnels B2 ]
+c755d1c4	[ Tunnels B1 ]
+dcc3eb2b	[ Cyclotron Level 5  ]
+bbf11325	[ Cyclotron Level 4  ]
+c28ff4ef	[ Cyclotron Level 3  ]
+133bc923	[ Cyclotron Level 2  ]
+adab6dab	[ Cyclotron Level 1  ]
+baad583a	[ Apartments 25F ]
+39e52e0e	[ Apartments 20F ]
+d92ead0b	[ Apartments 15F ]
+c4294205	[ Apartments 10F ]
+a498bd4b	[ Apartments 5F  ]
+f4448e9b	[ Apartments 1F  ]
+9c411709	[ Unused Map 2 ]
+204b9327	[ Akihabara  ]
+57c1d1ef	[ AMP HQ, Fire Stairs  ]
+5895c6f0	[ Unused Map 1 ]
+e974fb4d	[ AMP HQ ]
+f1588f45	[ Emergency Way 28F  ]
+f675c087	[ Emergency Way 27F  ]
+6cd17204	[ Emergency Way 26F  ]
+e4453cf3	[ Cyclotron Core ]
+3db08e1b	Overview, fixed
+0547c4f8	Behind, fixed
+445ccda4	High angle, fixed
+9456137e	Circle selected character
+d4e80751	Follow beside and behind
+6926e11e	Follow behind
+17984f12	1 2 3 4 5 OFF   ON  
+61542404	Restore defaults
+4e84297a	Key settings
+bd48e859	Battle camera:
+d25d922b	Pre-battle pause:   
+ca2a188e	Cursor auto-guide:
+bad4c3a7	Cursor speed      <   > 
+39996681	    Restore defaults
+d3bccad5	        Guide cursor
+53484aa8	     Speed up cursor
+b12e0ff6	            Open map
+00ded7dc	        Open weapons
+441232eb	Choose character ({LR})
+b3d7f253	Choose character ({L}{L})
+0119e0b8	           Open menu
+55cdf6c8	              Cancel
+87d6ad6f	          Click / OK
+95b5b970	         Change view
+deafc861	          Next icons
+391b5718	       Choose icon
+2af93713	       Choose target
+eb8bc3a4	    Choose character
+3a4dac78	    Use Yuki's skill
+f582fd8c	   Use Lebia's skill
+7eaae332	 Use character skill
+af863dc7	{C2}There is no map data
+d0bb7f50	{C2}No weapon equipped
+ac141c8e	Retreated safely
+e1f9990e	{i000}Obtained {i000}.
+bc9458f0	{i000}Found {i000}.
+84278596	{FL01}Treasure!
+f9fec70f	{FL11}Hey! Treasure!
+8930a10b	{FL21}Oh, treasure.
+e62fe78d	{FL04}Nothing here.
+7781405c	{FL15}Empty!
+5024ca7c	{FL24}Nothing, it seems.
+7bc52e6d	{E0}Obtained "Hand Blaster rounds (x12)".
+6bc05cb5	{E0}Obtained "Thunder Amulets (x8)".
+21d87c87	{E0}Obtained "Wakamizu (x3)".
+e08ea250	{E0}Obtained "Graviton Launcher round (x1)".
+85d0623c	{E0}Obtained "Explosive Amulets (x8)".
+3ea286f2	{E0}Obtained "Graviton rounds (x5)".
+d999baf5	{FL80}{E1}Obtained "Power Assist".
+863ccaf0	{FL81}{E1}Obtained "Talisman of Byakko".
+d9548930	{FL83}Obtained "Hand Blaster, D-Type".
+01d57b07	{FL85}{E1}Obtained "Talisman of Suzaku".
+5d599927	{E0}Obtained "Graviton Launcher rounds (x10)".
+c1412714	Empty.
+61f276e4	This click is still being made.|Please wait a while.
+1d4dbf8c	{FL10}"Not that way."
+5a78ad47	{FL20}"That way leads to the main street."
+9285599d	{FL07}"I thought it ran this way... but there's no sign of it."{ED}
+21c10680	{FR12}"Big as it is, where the hell is it hiding?"{ED}
+3f80e890	{FL20}"There's somebody over there! Let's ask!"
+81bff268	"Damn, that scared me. It just came at me...|That's a police robot, right? What the hell's going on?"{ED}
+f7c17f50	{FL07}"So you saw Cerberus. Where did it go?"{ED}
+75f4adbe	{FLZZ}"Up! It flew off, up there..."{ED}
+c273a736	{FL12}"Up... The roof of this building?"{ED}
+e5a35595	{FR22}"We have to stop Cerberus, quickly!"{ED}
+b6bc68b0	{FL07}"Let's go!"
+04835d07	"There are stairs down that alley. They'll take you all the way to the roof."{ED}
+51a146d3	{FL06}"Thank you."
+5df0f736	{FL15}"Feels like we've done this before..."{ED}
+b852bfc9	{FL22}"...But this time something is a bit different...|The flow of ki is disturbed... more than ever..."
+97527678	{FL20}"Have you seen anyone around here|wearing the same uniform as us?"{ED}
+5a00eeed	{FLZZ}"Huh? You mean somebody dressed up|like a shrine maiden, like you?"{ED}
+6ccff42f	{FL25}(Oh! I walked right into that!){ED}
+4147c202	{FLZZ}"Ah, I get it!|You mean a big scary cop, like the one next to you."{ED}
+f4767c4f	{FL20}"Y-yes, that's it!"{ED}
+b7c960c9	{FR17}"Why, you... I keep my mouth shut and..."{ED}
+bb2148ef	{FL25}(Kiddy, please! Calm down, calm down!){ED}
+7d551e26	{FLZZ}{FRZZ}"Nah, haven't seen anyone."{ED}
+03dd3029	{FL20}"I see. Thank you for your help."
+e48609b6	{FL10}"Seen a woman around here in the same uniform as mine?"{ED}
+3239d5f5	{FLZZ}"Hmm, same as yours, eh... Nope, can't say I have."
+d69f2f20	{FL03}"It won't open."{ED}
+9549f6a9	{FR12}"Tried pushing and pulling?"{ED}
+5d29132e	{FL27}"It seems to be locked."
+84a9782c	{FL07}"It still won't open."
+6b4b4878	{FL16}"Leave this sort of thing to me!"
+3a76e9b5	{FL24}"It still won't open, will it?"
+9cc968e1	{FL07}"You mustn't leave this room. It's swarming|with runaway security units out there."{ED}
+1a232508	{FLZZ}"Gotcha, lady. The game's just getting good anyway,|so we'll sit tight right here."
+d5eb5436	{FL17}"Hey, you lot!"{ED}
+c6a5bcfc	{FLZZ}"Whoa! Who are you?!|We ain't done nothin' wrong..."{ED}
+b5b52704	{FL17}"Quiet!{>}|{FL12}Listen: don't you dare set foot outside this room."{ED}
+ede41fce	{FLZZ}"Huh?!"{ED}
+21ce541b	{FL16}"Got that?!"{ED}
+0eab9043	{FLZZ}"Y-yes, ma'am..."
+3be05d42	{FL22}"It's very dangerous outside.|Please don't leave this room, whatever happens."{ED}
+edd3ad13	{FLZZ}"Okay. We're at a good bit anyway,|so we'll sit tight for a while."
+4765ace7	{FLZZ}"Heh heh... We're not betting any money here. No way."{ED}
+43e9c360	{FL03}"I didn't ask about that..."{ED}
+655c8b85	{FLZZ}"R-right, of course... Heh heh heh..."
+a635625e	"How about it, lady? Want to play?"{ED}
+63c7c8e1	{FL10}"Sorry, I'm on duty. {>}{FL12}More to the point, you lot..."{ED}
+4b92dc20	{FLZZ}"Wh-what? We just love a good game of mah-jongg..."{ED}
+5693937b	{FL16}"Oh yeah? Then why sneak around playing it|in a run-down old dump like this?"{ED}
+abac5ba6	{FLZZ}"Gulp..."{ED}
+28d12623	{FL10}"Well, never mind. We've got bigger problems right now."
+061b8f3c	{FLZZ}"Wh-what are you staring at..."{ED}
+e85701cb	{FL25}"You've already won with that hand."{ED}
+a1d55e9d	{FLZZ}"Huh...? {wc}Oh no! I missed it!"{ED}
+c9966072	{FR14}"Nami, you know mah-jongg?"{ED}
+3feebc61	{FL26}"Yes, but I'm the worst player in my family."{ED}
+4a69d2f8	{FR15}"Your family..."|(The Yamigumos are into mah-jongg?)
+7e65616c	North: "Ha! Pon!"{*}
+0b23d6cb	South: "Damn, always calling... mutter, mutter..."
+bd0e6b27	{FL00}"Just junk, it seems."
+c8423502	{FL10}"Scrap metal."
+44b8a5b0	{FL23}"Ugh... It's filthy."
+7fe490eb	{FL10}"Hasn't changed since last time."
+dc935c7e	{FL23}"Ugh... It's still filthy.|Isn't anybody going to clean this up?"
+24776ac7	{FL10}"Hey there, you lot!"{ED}
+e223f515	{FLZZ}"Whoa! Oh...|You're the police officers from the other day."{*}
+48bfaed1	"We heard one hell of a blast upstairs after you left,|and everything shook. What happened?"{ED}
+f1f55ab0	{FL10}"Oh, that. We smashed up|the Cerberus that'd gone haywire."{ED}
+0907ff95	{FLZZ}"Ah, so that was it..."{*}
+2cda8b08	"Smashing it is fine by us, but where's|the new robot to replace it?"{ED}
+7bd67b0d	{FL14}"What, they haven't sent one yet?"{ED}
+70ad0806	{FR20}"Kiddy, let's contact Lebia later. This whole mess|has probably delayed the new units."{ED}
+976752eb	{FLZZ}{FRZZ}"Make it quick, please. It ain't safe around here."
+8a461047	{FL10}"You've been playing ever since?"{ED}
+5bbe13e5	{FLZZ}"Yeah, we just can't settle it."{ED}
+c5c9179e	{FL26}"You really do love mah-jongg."{ED}
+d8695245	{FR15}"That's not the point..."
+38ed1d73	"Hah... hah... hah..."{*}
+3dc691a8	"I'm the caretaker here. I was making my rounds|when the security units suddenly attacked me."{ED}
+95c7f67e	{FL07}"I understand. Now listen, stay right here.|Help is on the way."{ED}
+6cdd9750	{FR11}"We'll smash up that Cerberus system for you.|Just hang in there a little longer."{ED}
+457f69d8	{FL21}"Please hold on."{ED}
+0dc86386	{FLZZ}{FRZZ}"Yeah. You be careful, too."
+f207778f	{FL00}Looks like food. I don't see any ammunition...
+fa7aea64	{FL10}"Pineapple"... Oh, they're just cans.|Not what I'd call heavy weapons.
+ac7b35f1	{FL20}These wooden boxes seem to be full of canned pineapple.{*}
+323a55a8	{FL25}Oh... made in 1998...?|They're thirty years old. Quite the antiques.{*}
+a9b6b7b9	{FL23}The use-by date is, of course... I'd rather not|imagine what's in them now.
+667b09f7	"Yes, there was quite a commotion the other day.|A Cerberus system came down on the roof..."{*}
+4b880dc9	"As the manager of this building, I've had no end of|trouble. Hm? Say, aren't you..."{ED}
+fdbb3b6a	{FL15}"W-well, see ya..."
+e6d83ca9	{FL23}"I'm very sorry for the trouble we caused the public..."{ED}
+44d7d937	{FLZZ}"Eh? Then..."{ED}
+5a7fc08a	{FL24}"Yes, we're the ones who destroyed the runaway|Cerberus system on the roof of this building..."{ED}
+680221e1	{FLZZ}"Hmm, so that was you..."{*}
+3b73d32c	"Well, don't worry about it.|We might've been in danger too if it had gone on."{ED}
+e1641623	{FL21}"Thank you. It helps to hear you say that."
+3c8adc16	{FL07}"It's gone...?"{ED}
+91b2bf22	{FR27}"Have we lost it...?"{ED}
+f6a406e3	{FL16}"No..."
+6f2e09c2	{FL12}"Here it comes..."
+f0527a8e	{FR54}"Are you all right?! Katsumi, Kiddy, Nami..."{ED}
+58638d8f	{FL26}"Yes..."{ED}
+1b712546	{FL01}"More or less..."{ED}
+22381b1b	{FL12}"Hey, Lebia! What the hell was all that about?!"{ED}
+7bbae894	{FR40}"A malfunction in the new system put a load on|Cerberus. That seems to have set it off."{ED}
+cea78d71	{FL07}"...'Seems to have'...?"{ED}
+368d7d7a	{FR41}"But it's all right now!"{*}
+f99f6a23	"We know what overloaded Talos, too...|From now on it should work properly."{ED}
+a43eb5ec	{FL22}"Lebia... don't you think there's something|you ought to say first?"{ED}
+f94ec2f5	{FR40}"...?"{ED}
+b63826c8	{FL27}"I kept quiet earlier, but you tampered with Katsumi's|present without telling us, and on top of that..."{ED}
+db8580f8	{FR43}"I'm sorry... for not talking to you first..."{*}
+e631379c	{FR41}"But we got to test it early on.|In the end it all worked out, didn't it?"{ED}
+c5479abd	{FL12}"Worked out?! Don't give me that crap!"{*}
+f4913e43	{FL16}"It's pure luck nobody died!|Some civilians got caught up in it and hurt!"{ED}
+5584c64f	{FL07}"Exactly. Honestly, you tech geeks..."{ED}
+4c26255e	{FR42}"What did you say...?"{ED}
+473d6843	{FL16}"You know what? Visionaires actually like|getting implants stuck in their bodies,{*}
+bc05d969	{FL12}and then they think it makes them so damn special.|Arrogant jerks, all of 'em. That's why this happens!"{ED}
+a7b1debe	{FR52}"K-Kiddy... And Katsumi, too...|Isn't that... going a bit far...?"{ED}
+9b4de2dc	{FL07}{FRZZ}"No!! It's high time somebody said it..."{*}
+d99d93c2	"You think there's nothing you can't do|with your Visionaire powers, don't you...{*}
+53e97614	but in this world..."{ED}
+1f0168a4	{FR42}"There's nothing in this world that can't be analyzed|electronically... Nothing that I can't decode!"{*}
+6c193bed	{FR41}"I could decode all of your magic, Katsumi...|and make a perfect copy of you, if you like...?"{*}
+7c706b38	{FR45}"That's right! Your magic, your powers...|One day I'll copy every last one of them...!"{*}
+922663be	{FR42}"And then... I could run AMP all by myself!"{ED}
+aba8422b	{FL02}"You've got to be kidding...!{>}|{FL07}You gave me this just for that?!"{ED}
+3ec22f04	{FR16}"Katsumi... Give it back! Who needs it!!"
+6ab88bd5	{FL05}"Ow, ow, ow...!"{ED}
+4bf8fb8e	{FR40}"It won't come off."{ED}
+4372a2d7	{FL03}"Huh...??"{ED}
+e5f4b662	{FR41}"Don't worry, it won't harm you...|It'll come off by itself once it has all the data."{ED}
+e8fe5564	{FL05}"Lebia... You...!"{ED}
+b8e7c44f	{FR52}"Ohh, please... No fighting...!|...L-let's just go back to AMP headquarters, okay?"
+04d059ca	{E0}Obtained "Tron Key".
+d9ead64a	{FLZZ}"Hmm, uniforms are getting real fancy these days.|Say, which club do you work at, miss?"{ED}
+255033ce	{FL17}"Why, you... What the hell do you take me for?!"{ED}
+a613a6e3	{FR22}"K-Kiddy!"{ED}
+a6906695	{FL10}"Relax, I'm going easy on him."{ED}
+4087edba	{FR22}"I should hope so!"{ED}
+84320984	{FLZZ}{FRZZ}"Ughhh... Ow, ow... That's just cruel, man."{ED}
+f279e9c7	{FL12}"So, did you see her or didn't you?"{ED}
+afeea706	{FLZZ}"I didn't see anybody!"
+e275dfb1	"Which club are you with, miss?|That's a cute costume."{ED}
+8a4b56c9	{FL20}"Hm? Oh, th-thank you."{ED}
+dd60a06d	{FR15}(Why are you thanking him...?)
+6633d58e	"Ah, you're looking for somebody?|And she's a cop like you? Don't know her."{ED}
+557e7d1e	{FL12}"Doesn't ring a bell?"{ED}
+91c7ea8b	{FLZZ}"Well, someone dressed like that|would stand out in this town."
+99bb8695	{FL23}"You haven't seen her, then?"{ED}
+c840da6a	{FLZZ}"Nah. Sorry, don't know her."
+a955b220	"Ooh, I'm starving...|Hey lady, you got anything to eat?"{ED}
+4cd0e25c	{FL14}"Afraid not..."{ED}
+ee4741a4	{FLZZ}"Figures. As if a cop would give me a handout."{ED}
+1d3ad624	{FL12}"There's work out there if you really want it.|Get a proper job and earn your keep."
+2cc131c4	{FL23}"No... nothing."{ED}
+1efd1f07	{FLZZ}"Figures. Shrine maidens only do exorcisms."{ED}
+8c5d941c	"Oh, sure, I met a girl just now|in the same uniform as yours..."{ED}
+e8f72333	{FL10}"Bet it's that guy, Lum Cheng."{ED}
+7021b76d	{FR25}"Kiddy, 'that guy'...? It was a girl.|You heard the voice."{ED}
+cd812167	{FL15}"I know that much!!"
+b62726ad	{FL25}"Are you all right?! Kiddy!"{ED}
+c9a46dcf	{FR15}"Yeah, just about... Ow, ow..."{ED}
+f170f052	{FL27}"Honestly, Kiddy. Please don't be so reckless."
+810ca394	"No, look... That's how that part goes, see?"{ED}
+570534e1	"No way. This goes here, so that goes there!"{ED}
+764d2178	{FL15}"What are these two on about?"
+37b8b23d	{FL25}"What could these people be talking about?"
+6e883013	"Get it now? That's why it turns out that way."{ED}
+311cfd00	"Huh, really? And here I was sure that..."{ED}
+2a7b6286	{FL15}"What are they talking about..."
+c3808677	{FL25}"What are they talking about?"
+11c25651	{FL16}"Tch, it's locked."
+dbbb9cec	{FL27}"Is it locked? It won't open."
+6f1c570e	{E0}Used "Tron Key".
+46b0dfb9	{FL10}"Hey, I've got some questions..."{ED}
+20444738	{FLZZ}"Ah! One more page, just one more... Please w--"{*}
+eb75d068	{FR69}"...Oh, it's you. I thought you were my editor.|I'm busy right now, so don't talk to me."{ED}
+e696a639	{FL12}"Police. This'll be quick, so cooperate.|What I want to know is..."
+39fe64ec	{FR69}"Ah, that would be from the opening of volume 9.|{wf}Oh, or was it the preview in volume 8?"{ED}
+892ff02f	{FL10}"??"{ED}
+546c3a9d	{FR69}"By the way, Kiddy, your hair turned red|while nobody was looking, didn't it?"{ED}
+f1dbb207	{FL14}"Who are you?! How do you know my name...{>}|{FL12}And besides!{wf} My hair's always been red!"{ED}
+336cfa58	{FR69}"Ah, let's leave it at that, then...|Better not to go into it any further... mutter..."{ED}
+bd1a5a17	{FL11}(...It's no use. I'd better stay away from this one.)
+6653a1af	{FL10}What the hell is this guy...?
+bbf1feb9	{FL25}"Aah! What's with this person? The face is paper-thin..."{ED}
+5e61fb34	{FR69}"Hm, who is it? I'm busy..."{ED}
+83d868c2	{FL20}"Excuse me, I'd like to ask you..."{ED}
+d66b0a8c	{FR69}"Ah, if it isn't Nami! Phew, you've saved me!"{ED}
+4d1e2a0b	{FL20}"Eh? Ah... How do you know my name...?"{ED}
+34532f36	{FR69}"What a silly question. How could I not know it?"{ED}
+e3f80b88	{FL23}"Oh... is that so?"{ED}
+c7d986c5	{FR69}"Anyway, my serial has a year-end deadline and it's|a madhouse. Look at the terrible state of my room."{ED}
+3d9c6eca	{FL20}"Um, yes, it certainly is a mess."{ED}
+7f490ab0	{FR69}"So, could I ask you to do some cleaning?"{ED}
+ea95bb2f	{FL21}"Of course! I'll get started right away."
+666f3676	{FL12}"Nami, what the hell are you doing?!|We're in the middle of an investigation!"{ED}
+d7ce8857	{FL24}"Ah! What am I doing?|Somehow I felt I had to do as I was told..."{ED}
+1b3e6aab	{FR69}"Heh heh heh..."
+d5a93b3b	{FL25}Who is this person...?!
+3a2c130d	{FL14}Hey! These are original manga pages!!{*}
+67f11dd0	{FL15}...Or so I thought, but it's a monitor...|How do you draw on that?
+34ba93f0	{FL21}Oh! It's the next part of the manga I read last week!!{*}
+98398e04	{FL25}...Hm? Then when is the deadline...?|Will this be all right...?
+8f986bf8	"This building doesn't go any higher."
+9847f3ba	"Hey, miss, take this.|It's no use to me anyway."{*}
+2c8acaec	{FL21}"Thank you very much."{ED}
+82cf254d	"I'm all out now."
+848a01ac	{FL20}"It won't open."
+9ddbb651	{FL16}"Tch, it won't budge.{>} In that case..."
+94a6a950	"15th anniversary sale! Eggs (one pack per person)"...{*}
+266b17d4	{FL14}Huh, so there are shops selling groceries here, too.
+571376ed	{FL21}Oh, that's cheap. Shall we go and buy some?
+8a52e80d	{FL10}"I'd like to ask you something..."{ED}
+1e220962	{FLZZ}"Nooo, my mobile! My data! My daaata!"{ED}
+bb4d55f1	{FL14}"Wh-what's with him?"
+48621422	{FL20}"Excuse me, may I ask you something..."{ED}
+111b2868	{FL25}"Wh-what's the matter?"{ED}
+7d2a00fc	{FLZZ}"All of my data's gone!|Damn it, they sold me a dud!"
+b75b175d	{FL10}"The nationwide chain you can trust: Assembler Home|Terminals, Akihabara Main Store", huh...{*}
+a037b6fc	Well, every home has a terminal these days.{>}|{FL15}I'm not too good with those things, though...
+e8e191e3	{FL20}"The nationwide chain you can trust: Assembler Home|Terminals, Akihabara Main Store"...{*}
+06df572d	I've heard that Assembler|was a very old computer language...{*}
+06e7ab0c	I think it had another meaning, too...{>}|{FL23}What was it again?
+69c5eae2	{FL10}"Hey... Got a question for you..."{ED}
+97224a5b	{FLZZ}"Waaah... Please, give me a break...|It's not our fault that your data's gone..."{ED}
+c0854413	{FL14}"Huh? What?"{ED}
+ceeb0db4	{FLZZ}"Oh... You're not here to complain?|It's just, with that scary face of yours..."{ED}
+6bc201b5	{FL12}"Well, excuse me for being scary."
+e1bcb737	"What on earth is going on? All our computer data|wiped out overnight. What am I supposed to do?"
+2506106b	{FL20}"Excuse me..."{ED}
+b94fb480	{FLZZ}"...Yes? Are you here for the exorcism? Eh? No?|I'm at my wits' end..."{*}
+906ccd81	"All the data on the shop's computers has vanished...|Maybe it's some kind of curse... Just kidding, but..."{ED}
+0002691a	{FL23}"I wonder what it could be..."{ED}
+3f82e70b	{FR11}"Don't be stingy, do him an exorcism.|You're here anyway."{ED}
+62d40e63	{FL27}"An exorcism isn't something you do|just because you happen to be there!"
+d7b60aba	"Yeah, a girl in the same uniform as yours|just ran by. She looked real upset."{ED}
+41c76042	{FL12}"Which way did she go?!"{ED}
+88bd08bf	{FLZZ}"Left down this back alley, right to the end."{ED}
+728cc32a	{FL10}"All right!"
+62689b1d	"Yeah, a lady cop just ran by here.|She looked real upset."{ED}
+6d3d9cee	{FL27}"Which way did she go?"{ED}
+4b04657a	{FL20}"Thank you very much. {>}{FL27}Kiddy, that was probably..."{ED}
+e03fe098	{FR16}"Yeah! Let's hurry!"
+e73994bd	{FL27}"Upstairs... I sense something."{ED}
+6e77d738	{FR16}"Let's go and see."
+a8560675	{FR17}"There...! That's her!!"{*}
+fc9a8dd7	{FL22}"She's fighting a Lucifer Hawk!!"
+7774b0fa	{FR33}"That woman wore the same uniform as me...|Is she a traitor?"{ED}
+0f55b243	{FL16}"No!!"{ED}
+af593961	{FL23}"A-anyway, let's leave the details until|we're back at AMP headquarters."
+4459d0e5	{FL36}"This city is a lot like Hong Kong..."{ED}
+aa2b29dd	{FR03}"...??"{ED}
+59ef11c5	{FL36}"Are you two... enemies?"{ED}
+6f44aaa6	{FL14}{FR25}"...??"{ED}
+5c59985e	{FRZZ}{FL36}"We may meet again soon."
+f44c6cc1	"Don't bother me...|I'm in the middle of a real nice dive here."
+048036ae	"What? I've got no business with cops.|Or are you gonna keep me company, sister?"
+684c24af	{FL14}"It's no use... He's completely out of it."{ED}
+5328e1e9	{FL03}"Lebia, did a Lucifer Hawk really appear here?"{ED}
+b9b35862	{MO}{FR72}<...Yes... Probably...>{ED}
+aea2317a	{FL23}"What do you mean... 'probably'?"{ED}
+cd9966c9	{FR74}<Well... The system is still in development...|Talos may have given us a false reading...>{ED}
+4dd011a9	{FL12}"Hey! You've got to be kidding me..."{ED}
+af4f02e5	{FR77}<Now, now... Isn't that a good thing?|As long as no one was hurt...>
+0f5b5a15	{FL05}"What's going on?! Why is the Cerberus system|attacking innocent civilians...?!"{ED}
+c722fa17	{FR12}"Lebia?!"{ED}
+c260888e	{FR76}<It's out of control... Yuki! Get the civilians to|safety, quickly!!>{ED}
+ce4f4aa3	{FL07}"We have to stop it!"{ED}
+c694a372	{FR12}"You bet! I'll smash it to bits!"{ED}
+b601211a	{FL27}"Let's go."
+4f1e4cf3	{FLZZ}"Eh? With cops prowling around here...|you're killing my business."
+185568d4	{FLZZ}"Ooh, hello, beautiful... How about it? Nice and cheap.|What? Not a customer? Then get lost..."
+20590970	{FLZZ}"Huh? Lucifer Hawk?|Is that something you eat?"{ED}
+9a509b6d	{FL25}"Kiddy..."{ED}
+815398c2	{FL07}"Kiddy, that's classified information!"{ED}
+8cc94a2d	{FR14}"Oh! Right, I forgot!"{ED}
+61690b44	{FL27}"Both of you, please, not so loud..."
+8e934042	"I don't know nothin'."
+933a5b0e	"Ugh, I'm so hungry..."{ED}
+f42dcc75	{FL00}Come to think of it, we left the birthday cake behind.{*}
+69eea40f	{FL01}Let's finish this quickly, and then: cake, cake!
+55667207	{FL10}Oh yeah, we were in the middle of Katsumi's party.{*}
+e96ed699	{FL11}Let's get this over with.
+0c26f36a	{FL20}Come to think of it, we left the birthday cake out|in Yuki's coffee shop.{*}
+1e1d1633	I should at least have put it in the fridge.
+8eb89447	"Damn, I'm only made of 100 polygons..."{ED}
+da5e6917	{FL14}...{w8}...{w8}??{>}|{FL11}I guess I'm about 150.
+ad43da0e	{FL20}I hear I take a lot of processing power,|especially the sleeves of this kimono...{*}
+024d7b84	{FL25}...What on earth am I saying?
+ac4a9e74	"Which shop has 100-gig hard disks at 90% off?"{ED}
+2a5ee015	{FL06}Oh yes, they used to have storage like that, didn't they.
+b69c8b6e	{FL14}Hard disks? They still sell those?
+568a080b	{FL20}Hard disk... What was that again?|I think it was some sort of old storage device.
+c8e0d51a	{FL03}Oh... Which station are they from?
+86dac0b8	{FL14}Huh... Which station's that?|Doesn't look like Ralph's section.
+6b0ae30e	{FL20}That's a patrol car of the regular police.|I wonder if they're out on the same case as we are?{*}
+7eba16eb	{FL20}But the regular police aren't supposed to get|involved with Creature Traps...
+a3934221	{FL03}I hear the air pollution in this block is right at the|legal limit. Even a clunky fan beats nothing, I guess.
+0d4ffd43	{FL13}Man... The air in Akihabara stinks.|Isn't this over the environmental limit?
+4ac85493	{FL23}Cough, cough...|The air is rather bad here, isn't it?
+ddfacad0	{FL03}What's with that neon sign?|I have no idea what kind of shop it is.
+efd791f5	{FL11}Akihabara's full of high-tech shops.|That crazy neon is just there to stand out.{*}
+c32b9909	{FL11}So the shop itself is probably just electronics.
+62b88a21	{FL25}Oh my... What is that neon sign?{>}|Is this a kung fu dojo or something?
+79176393	{FL07}Come on, we're on duty! No wandering off.
+2df95c47	{FL14}We're on duty! Leave that for later.
+5f57dde7	{FL27}We're on official duty! This is no time for detours.|We must find the Lucifer Hawk's signal first.
+90a5562c	{FL41}"It brings back memories, this place..."{ED}
+ef82bca7	{FR01}"Oh, right. This is Lebia's territory, isn't it?"{ED}
+74a777a8	{FL46}"Yes..."{ED}
+0bd44af1	{FRZZ}{FL25}"But it's strange... There's no commotion at all."{ED}
+2f435d49	{FR14}"You said it.|Not a trace of any Lucifer Hawk..."{ED}
+44a19650	{FL06}"Well, let's start by asking around."{ED}
+e629aa40	{FLZZ}{FR54}"Ah! Over there..."{ED}
+2bce1a36	{FL16}"What is it, Yuki?!"{ED}
+975486a5	{FR51}"Such a cute little shop..."{ED}
+7adf94eb	{FL15}{FR01}"That's not it!!"
+ceaf3754	{FL40}"All right, I'll move to backup{>}|and support you with {PL} once a battle starts."{ED}
+ca0d6cbe	{FL40}"There are a lot of civilians here, so I've removed|Grosspolliner from your gear. Okay, Katsumi?"{ED}
+1336ac63	{FR06}"Okay!"
+04b92456	{FL55}"I'll move to backup now{>}|and support you with {PY} once a battle starts."{ED}
+bcf981ae	{FL55}"Please be careful."
+8cddb49f	{FL07}Roadwork everywhere at this time of year...|Can't they do something about it?
+4690bc8f	{FL14}Roadwork, huh... No way through here.
+696d8bd8	{FL25}"Sewer work in progress. Sorry for the inconvenience."|It seems the road is closed.
+1c1bd2b6	{FL06}Is this the cute shop Yuki was talking about?
+3e8fd975	{FL15}So this is the cute shop Yuki was talking about?
+a8e89fe6	{FL26}That sign looks a bit out of place here.
+0d8823b3	{FL06}What do they sell?|I can see teddy bears dancing inside...
+57394ccb	{FL14}What kind of shop is this?
+7e89a10f	{FL25}Oh? There's a bear.|What do they sell here, I wonder?
+17924834	{FL04}Mankind went on polluting the sky|until the acid rain burned into its own skin...{*}
+18eef706	{FL08}It's a bit late to switch to electric cars now...
+87886603	{FL14}Ooh, was that this year's Tron RS that just went by?
+8a4dd372	{FL26}The road is surprisingly clean.
+dac1bb1a	"Silent Moebius, all 11 volumes, now on sale!"{*}
+80954537	{FL00}Oh, the cyberpunk comic that ended in the late|20th century. Did they reprint it?
+0612dabb	{FL15}I feel like... I should remember this... What was it?
+5a4a872e	{FL21}Ah, I've heard of it.|It was a comic that ran for about ten years.
+e3442772	"All ages and backgrounds! Raises, bonuses, 5-day week"?{>}|{FL00}So what's the job?
+851c89cd	"All ages and backgrounds! Raises, bonuses, 5-day week"{>}|{FL14}Hah, they left out what the job is.
+d76e8c92	"All ages and backgrounds! Raises, bonuses, 5-day week"{>}|{FL26}Those are rather good terms.
+cb5560b6	{FLZZ}"Slump like this, business is dead... mutter, mutter..."{ED}
+d48602b2	{FL08}I'm short on cash this month, too...
+31ae95a1	{FL16}Bad times mean more crime, too. That's the trouble.
+5cfb31a4	{FL26}And still, everyone works so hard and does their best.
+89dd575c	{FLZZ}"The Narutaki Detective Agency should be around here...|Let me see..."{ED}
+2dd335a3	{FL03}What's that? Never heard of it.
+7779b55b	{FL15}Narutaki? What kind of nonsense is that?
+1659ad03	{FL20}That person is in the wrong story...
+163d3544	{FLZZ}"Wow, 2,000 yen flat! What a great place!"{ED}
+832a98a1	{FL06}Heh... It's cheap, but don't let them sell you junk...
+7d023372	{FL10}Yup. This has always been the cheapest place for parts.
+6ae6125a	{FL25}Oh no... Surely that's not...
+4335c9cf	{FL07}"So this is Logic Space..."{ED}
+036acd33	{MO}{FR79}<Katsumi, can you hear me?>{ED}
+11b3ec20	{FL00}"Yuki?! Yes, I hear you."{ED}
+7d41d416	{FR79}<The map viewer links to data of real buildings,|so it won't work in Logic Space. That means...>{ED}
+7ff967a1	{FL27}"We have to find Lebia on our own."{ED}
+95c20c7e	{FR78}<Please be careful, everyone.>{ED}
+5f2f1f9d	{FL10}"Leave it to us."{ED}
+99f1d7fd	{FR79}"I'll be your backup in battle,|from this terminal in Lebia's room."{ED}
+f17056e8	{FL07}"Understood."
+6b55d9ce	{FL14}"Hey, is there even a way out|of this crazy place?"{ED}
+f30c8541	{FR25}"It feels more like we've been locked in..."{ED}
+15a1bc42	{FL07}"Anyway, let's look around some more."
+967bb83e	{FL14}"Huh? What the hell..."
+25dffa24	{FL03}"What is this?"
+68844953	{FL25}"Is it... crystal?"
+72853f3f	{FL07}"How far does this corridor go on?"
+e459930c	{FL17}"Aaargh, does this path ever end?!"
+ea90808b	{FL25}"It's such a long way. I can't see the end."
+a36c9ab9	<Checking user{wc}.{wc}.{wc}. {wc}User not recognized>{*}
+bae67c63	{FL07}"It's protected..."
+f79a7739	{FL16}"Tch, it's protected...|We can't get any further like this."
+9abc3b34	{FL27}"It's protected by a retina and fingerprint check.|I don't think we can go any further."
+c84c1934	{FL07}"This is Logic Space, all right.|You can actually see the protection."
+acc0a246	{FL16}"In other words, we can't get through. Tch."
+e4e2f876	{FL27}"Is this how a protection program looks|when you make it visible?"
+6777cdb3	< Structure Viewer started >
+80f1a5c1	{FL12}"Watch out! Lucifer Hawk!"{ED}
+10bb6c3c	{FR25}"There... {>}{FR22}There's a little girl over there..."{ED}
+8da18fcb	{FL03}"...{Wf}Lebia?! {>}{FL05}Doesn't that girl look like Lebia?!"{ED}
+6c52df48	{FL16}"...First we have to take down that Lucifer Hawk!"
+d95bcd12	{FR03}"...Who {Wf}are you?"{ED}
+fce612aa	{FL64}"Lebia... {Wf}I'm Lebia..."{ED}
+c58c38a9	{FR13}"I knew it!"{ED}
+d6b590e5	{FR25}"What's the matter, Lebia? Why are you in this place?"{ED}
+cf9d6a5a	{FL64}"I'm Lebia... I'm ten years old."{*}
+bb389aa6	"I was sad... and lonely... and I just couldn't forget it.|So I'm still here, still ten years old."{ED}
+ad741046	{FR04}"Sad? What could have made you so..."{ED}
+45355896	{FL64}"I'm Lebia. Ever since I was little,|everybody called me a genius."{*}
+7727a49b	"'The granddaughter of Stefan Maverick, the genius'...|That's what everybody always called me."{ED}
+0d3e1d0e	{FL64}"'She'll follow in her grandfather's footsteps|and be a first-class Visionaire.'"{*}
+7693ad15	"That's what they all said. I was different|from normal children. I couldn't be the same as them."{ED}
+b1905e98	{FL64}"But I'm Lebia. I'm just a girl. I only wanted|to be a normal little girl, just like everybody else."{ED}
+76ce66f8	{FR23}"A normal... little girl..."{ED}
+6c377f8a	{FR13}"Playing... crying... laughing..."{ED}
+47c24106	{FL64}"I wanted to tell someone... to have someone listen...|All the things I couldn't say as a child..."{ED}
+542ceebb	{FR04}"I see... So you've been here all this time,|still ten years old...{Wf} You poor thing, all alone..."{ED}
+af5bc854	{FL64}"Thank you... for listening to me..."
+4ba4b037	{E1}Obtained "Small Key".
+4c4d4c30	{FL08}"Lebia... I thought she'd grown up|with everything she could want..."{ED}
+cc5a0bbb	{FR24}"She was trying not to show us her weak side."{ED}
+ac6a0d16	{FRZZ}{FL13}"'Visionaires...|like getting implants stuck in their bodies'... huh..."{*}
+f0b0de80	"Yeah, right... As if a ten-year-old girl would want|to have weird machines stuck in her body."{*}
+8dce4aee	{FL16}"...I should {Wf}never have said that..."{ED}
+e2574963	{FL07}"Let's keep going... We have to save Lebia..."{ED}
+585499cb	{FL12}"Yeah!"{ED}
+bfc236ca	{FR22}"Yes!"
+d83824c5	{FL16}"There's that Lucifer Hawk!|Looks like it's been waiting for us!"{ED}
+c3d57fd2	{FL07}"Let's go!"{ED}
+109828da	{FR27}"Yes!"
+9c68e7e6	{FR04}"Lebia... {W8}So you're Lebia, too."{ED}
+4b67d124	{FL65}"Yes... I'm Lebia. I'm seventeen now."{*}
+98d643c3	"By then I'd inherited the system my grandfather had|built, and started my life as a Visionaire."{*}
+e72e45f8	"I knew every computer in Tokyo.|People even said I was the one protecting this city."{ED}
+ac83ef2b	"But I still just wanted to have fun. I didn't feel|like that at all...{Wf} My destiny was too heavy..."{ED}
+bb3f8841	"At times I felt empty, and wanted to throw it all away...|{Wf}But I'm not just any Lebia."{*}
+9e18f620	"'Lebia, the strongest and greatest Visionaire'...|That was the name they gave me..."{*}
+fdc78c80	"And then I met him...|Stefan...{wf} Yes, he had the same name as my grandfather."
+27f10e88	{E1}Obtained "Key of Memories".
+7fa011b5	{FL03}"{s4}...'Lebia's Memories'?{Wf}{s0} Is that what it says?"{ED}
+6b8950b9	{FR25}"It's locked. It doesn't seem to be a magic barrier."{ED}
+a7030af4	{FR16}"No good... I can't open it, even with my strength..."{ED}
+b41528b0	{FL07}"I guess we have to look for the key."
+75aab4e7	{FL07}"It won't open without a key."
+af9e4cd6	{FL16}"No good. We do need the key..."
+b1905e7a	{FL27}"We need a key."
+15e445b9	Used "Small Key".
+bfe0de35	{FR25}"Oh! {W8}That key we picked up earlier...|Could it be for the door we couldn't open?"{ED}
+139257ff	{FL14}"Oh yeah, there was a door like that."{ED}
+1b23da4a	{FR07}"Then let's go back there."
+d33f2308	{FL03}"Stefan... Could he be the young man in the hologram...?"{ED}
+83043380	{FR11}"Anyway, we've got a key now.|Let's try that room!"{ED}
+3a97395d	{FL27}"The one called 'Lebia's Memories'..."
+c9b8b022	{FR23}"He has the same name as Lebia's grandfather."{ED}
+7f0a0573	{FL12}"No point digging around in Lebia's past now.|{W8}Let's go!"
+2e534db1	{FL03}"It's a music box...|{Wf}The lid says 'Lebia's Memories'."{ED}
+3b287dae	{FR24}"Is it all right to open it...?{wf} Peeking|into someone else's memories..."{ED}
+aa9f10c6	{FL12}"It's a bit late for that!{wf} We've been hearing|her memories all this time!"{ED}
+705faafb	{FL04}"You're right... Let's open it."{ED}
+e243b683	{FR27}"I suppose we have to."
+1e29a2ce	{FLZZ}{FRZZ}Used "Key of Memories".
+255551c9	{E0}Found "Lebia's Heart".
+ff44fa05	{FL03}"A music box?"{ED}
+8d74a17c	{FR24}"It has a keyhole."{ED}
+55817839	{FR16}"Tch, this needs a key, too?"{ED}
+d1872c82	{FL06}"It can't be helped. Let's look for it."
+df21361d	{FL63}{FR68}"Heh heh heh... What foolish creatures humans are..."
+0fb39a54	{FL05}"Lebia! Snap out of it!"{ED}
+aa2794ab	{FL13}"Lebia! It's me! Don't you know who I am?!"{ED}
+76d5104c	{FL25}"Lebia! Please, come to your senses!"{ED}
+15cf3513	{FL13}"...Lebia."{ED}
+d73119b3	{FR23}"Lebia..."{ED}
+37215b66	{FL63}"Did you enjoy it...?|Such beautiful, sad memories, wouldn't you say?"{ED}
+468974d7	{FR05}"Y-you're...?!"{ED}
+d3738c5e	{FR16}"What are you doing here?!"{ED}
+7a8dd79f	{FL63}"Yes, I'm Stefan. A synthetic one, built|electronically out of Lebia's memories."{*}
+ed715718	"...Yes, a DHP, an artificial personality. But that|was quite enough to capture her heart..."{ED}
+377b4d96	{FR22}"?! What do you mean?!"{ED}
+d937621e	{FL63}"Lebia used herself as the test subject|when she developed the DHP..."{*}
+490a9048	"And without even realizing it,|she brought the Stefan in her memories back to life."{*}
+b7b798a0	"But they were only old memories...|The data was incomplete. That's where I came in."{*}
+20284fce	"Without knowing it, Lebia made a pact with me."{*}
+eff098c9	"In return for a perfect Stefan,|she would hand over all of AMP's data..."{ED}
+1ab81b8f	{FR02}"Who are you?! Show yourself!!"
+01a6414b	{FL63}{FRZZ}"Come, Lebia... This woman means to stand in our way...|Get rid of her..."{ED}
+d44c5085	{FL05}{FR12}"Lebia?!"
+126d4357	{FL07}"It looks like the Lucifer Hawk is using|Stefan's artificial personality."{ED}
+4cd9af9d	{FR27}"And that's how it's controlling Lebia..."{ED}
+d7b34f4f	{FL16}"That's just sick..."{ED}
+9a714ed8	{FL63}{FR68}"Come... Lebia."{ED}
+e960cc7b	{FL04}"Lebia... You've got it wrong...{wf} That isn't Stefan!{>}|{FL05}Wake up!!"{ED}
+84617030	{FL16}"She knows that...{wf} She knows, but she can't|refuse him...{wf} That's what's sad... {wf}about people!"
+eedbe483	{FL04}"How cruel... It's too cruel..."{*}
+b7956dcd	{FL07}"Everybody has something precious, deep in their heart...|{wf}And to use... to use that..."{ED}
+a62942a6	{FR63}"I could give you Lebia back... But...|What will I get for her? {wf}Will you take her place...?"{ED}
+659f9532	{FL02}"Take her place? Fine!|I'll take her place, then!!"{*}
+3382fb54	{FL04}"If I don't have to see Lebia this sad..."{ED}
+a71fad72	{FR12}"Katsumi?!"{ED}
+b8c51905	{FR25}"Katsumi...?!"{ED}
+851b5d13	{FL04}"A fate you can't escape...|A destiny you'd forget, if only you could..."{*}
+b92fef5b	{FL08}"Lebia and I are the same..."{ED}
+5b54cdad	{FR13}"Don't be stupid, Katsumi!!|{wf}Take her place? You can't just..."{ED}
+3c43e7e1	{FR27}"There must be some other way... Let's think..."{*}
+4ad85e83	"If we can find a way to wake Lebia up,|we may be able to do something."
+443d7b6d	{FR44}"Kill me... The one you see here is the weak me...|who couldn't look straight at the truth..."{*}
+f34886b2	"Please, kill that part of me..."{ED}
+1bdf9742	{FL04}"The sadness of wanting to understand the truth..."{*}
+40591589	"But that's a mirror of my own heart. {>}{FL08}I feel the same..."
+c433c67a	{FL06}{FR10}"We did it...!!"{ED}
+b0da9dc0	{FL23}"Is Lebia back to normal now?"{ED}
+9e69b9e3	{FLZZ}{MO}{FR76}<Katsumi! Kiddy! Nami!!>{ED}
+79a9f5b9	{FL01}"Lebia! Is that you, Lebia?!"{ED}
+19dab930	{FR77}<It's the Lebia here at AMP!|{wf}The real... {w8}our real friend...!>{ED}
+f50cd805	{FR76}<Save it for later! The battle isn't over yet!>
+aa934c97	{FR79}<Ending Psycho-Dive...>
+2751d54a	{FL05}"No good. Every system is cut off from the|main computer... I can't open a single door..."
+352383be	{FL20}"It won't open. The system is down,|so in a case like this..."
+43053f83	{FL16}"Damn, it won't open... All right, then...|{FL14}{wc}I guess I can't just smash it..."
+a8e4a8dd	{FL20}"You do it like this... Switch it to manual, and..."
+6c8f2f4f	{FL03}It's no use...
+0cffdec1	{FL23}This one won't open either...
+6e326c25	{FL12}Switch it to manual?|{FL00}No, wait. I can force it open. Leave it to me!
+77ed7752	{FL03}It won't open...
+cb28de55	{FL20}I'll switch it to manual.
+70f353f4	{FL10}All right!
+ca8ec8cc	We can't get through here.
+b48f1b0b	{FL79}"Please head for the hangar. Our only way out is|the Simurgh. I'm on my way there, too."
+5163edce	{FL51}"Katsumi, here's your coffee."
+c520de88	{FR06}"Thanks... Yuki."
+2b7f3898	{FL53}"Um... Katsumi...{w4} You're still...{wc} angry...{w8} aren't you..."
+5da365dc	{FR04}"No... more like depressed. {w8}At myself..."
+4e22cbea	{FL52}"...??"
+9b6630ec	{FR04}"Rejecting somebody's powers, just like that...|Who do I think I am...?"
+ebe40193	{FL56}"Katsumi...?"
+5477570b	{FR08}"None of us... has these powers because we wanted them..."
+e9f40cfa	{FL56}"I see..."{*}{FL50}"Oh!{wc} So then... you've already|forgiven Lebia...!!"
+1b8af95d	{FR00}"...The ring."
+a0b0bacc	{FL52}"Hm?"
+32766819	{FR07}"The ring is another matter...|It's creepy, and it still won't come off..."
+72bdbad1	{FR07}"Honestly... What is Lebia thinking...?"
+8035a120	I have to bring Katsumi her coffee.
+56114fb8	{FL07}"Anyway, we have to get out of here..."
+bc10737c	{FR10}"Yeah..."
+4114ec90	{FL07}"No good. It won't respond at all."
+142e5b22	{FL16}"Tch. Dead as a doornail."
+53209325	{FL27}"It's no use. The system is completely down."
+5c681459	{FL44}"I'd copy Katsumi's data and use it|in place of the key to Nemesis..."{*}"That was my excuse for the research, but..."
+a5cc7b7a	"The truth is, I wanted to recreate Stefan's|personality from my memories of him..."{*}"To be led around by memories I'd sealed away...|{Wf}How foolish..."
+3c9cc532	{FR11}"Well, I'm kinda relieved..."
+19a7239f	{FL40}"Relieved...?"
+57f4f0b5	{FR50}"That perfect Lebia has a human side, too..."
+f8146ea1	{FR20}"Yes..."
+12689f7b	{FL41}"I'm sorry...{Wf} And thank you...|for saving me, even though I did this..."
+96eea6af	"Don't worry about Katsumi...|I'll find her and save her, I promise."
+a3e8666a	{FR62}<Program recovery is complete...|Please restart and adjust each unit manually.>
+5324e265	{FL46}"Understood...{Wf} Thank you, Dewey."
+a9a8dee5	{FL40}"Okay!"
+43e9fa39	"There! That's that..."
+56c0f29c	{FL46}"Now...{wf} All that's left is to restart each booth."
+bb292c09	{FR25}"This is the terminal the Lucifer Hawk came out of."
+d1101476	{FL43}"...I see.|So a Lucifer Hawk that can get into computers..."{*}"We'll have to rethink the barrier system here, too..."
+82ed986f	{FL41}"Okay! {W8}Nami, your terminal is working again."{*}{FR20}"Thank you very much."
+0f07cc26	{FL41}"Oh, that reminds me.|Your sister left something with me for you, Nami."
+a2d5b506	{FR25}"This is..."
+c9e5369d	{FRZZ}{FL89}{E1}Obtained "White Tiger-Blade".
+bece00cc	{FL48}"I'm sorry, Nami. I should have given it to you sooner..."{*}{FR21}"Please don't worry about it, Lebia."
+53e1304b	{FR52}"But how was the Lucifer Hawk|controlling you, Lebia...?"
+732d8a4e	{FL40}"That Lucifer Hawk linked itself to the artificial|personality, the DHP, and controlled me through it..."{*}"It must be controlling Katsumi the same way..."
+ff17fbbc	{FR54}"What?! But then..."
+57f2030a	{FL43}"Naturally, everything Katsumi knows is reaching|the enemy through the artificial personality."{*}"The question is what the Lucifer Hawk|means to do with it {Wf}in the end..."
+160ea07e	{FL46}"There! {W8}Yuki, your terminal's fine now."
+52c55996	{FR51}"My terminal is working again, too, thanks to you."
+adfc6e28	{FR13}"Still...|Where the hell can Katsumi be right now..."
+db0e9075	{FL46}"It'll be all right... Just as you all saved me...|we'll save Katsumi, I promise."
+0867e14e	{FR10}"Yeah..."
+20c11f09	{FR13}"Where the hell can Katsumi be right now..."
+a4fe8dc5	{FL46}"...Oh, yes. Take this..."{*}{FL40}"It's a new weapon I developed..."{*}"It can't fire rapidly, but it's a gravity gun with|much higher output: the Graviton Launcher."
+8c823b11	{FRZZ}{FL88}{E1}Obtained "Graviton Launcher".
+f32c604c	{FL43}"This is no time to go to another floor.|We have to get the office systems running again..."
+ef2f5b20	{FL46}"All levels restored! We can finally connect|to the outside."
+1620487c	{FL20}"It seems there's a call coming in already."
+85da1c36	{MO}{FR71}<AMP seems to be a rather leisurely job.>
+b5cdeb0f	{FL25}"...Excuse me? Um..."
+ab926291	{FR71}<Is it all right that nobody answers calls?>
+6e7686f4	{FL12}"Listen, you... We've had our hands full here!|We only just got the system running again!!"
+da4cd8c3	{FR70}<Is that so.>
+3ff59d92	{FL12}"So! Who! The hell! Are you?!!"
+6a0b44cc	{FR71}{vLUM01}{w4}<I am Lum Cheng.|I have been assigned to AMP as of today.>{*}{VLUM02}<I've run into a Lucifer Hawk in Akihabara.|Engaging it now. Over and out!>
+3f96166c	{FRZ-}{FL17}"Hey, you!! Wait a second!!"
+1efff271	{FL41}"I suppose that was our new member..."
+f84fb70b	{FR20}"So it would seem..."
+9d263a15	{FL50}"But why is she in Akihabara...?"
+7cde3457	{FR11}"In other words, she got lost, wandered around,|and bumped into a Lucifer Hawk, right?!"
+db00b2ba	{FL46}"It can't be helped..."
+61bfbbd6	{FR50}"Are we moving out?"
+d5b2ad4b	{FL41}"Yes!|Let's go to Akihabara and pick up our new member..."
+a79a62f9	{FR40}"Let me introduce you properly. This is our new member,|Lum Cheng, a feng shui master from Hong Kong."
+8dfe9de8	{FL20}"With Katsumi gone, we can really use the help."
+e4da0427	{FR10}"Well, I doubt she can take Katsumi's place."
+53c80481	{FL34}"Don't lump me together with that traitor!"
+bea73d3a	{FR12}"...What did you say?!"
+90ea550a	{FR52}"...How could you!!"
+5b536b64	{FR46}"Lum Cheng... I explained it to you before.|Katsumi is no traitor."
+1c09f6c5	{FL34}"Whatever her reasons may be,|she's still working against us, isn't she?"
+aa6b2899	{FR40}"Well, I suppose you'll understand in time...|I put it badly, too."{*}{FR46}"You're not here to replace anyone.|Just work for AMP as Lum Cheng, that's all we ask."
+486f364b	{FL30}"Understood."
+50e66233	{FR46}"For now, why don't you explore AMP headquarters?"
+aa05f6c9	{FL43}"Something is wrong with the Cyclotron..."
+3375a346	{FL55}"The Cyclotron? The one deep below Tokyo...?"
+28678d54	{FR40}"Yes. It should have been dead since the Silent Crisis|30 years ago, but we're picking up energy from it."
+138b2d77	{FL27}"You mean someone has got inside?"
+a59454fe	{FR43}"I don't know. When I try to scan the inside,|the protection is too strong to break."{*}"It doesn't seem to be just an electronic one, either."
+98838885	{FL34}"We should go there at once."
+e058b24d	{FL14}"Oh, somebody's eager..."
+36893928	{FR40}"Kiddy, Nami, Lum Cheng: you three go on ahead."
+d8042c0c	{FL10}"Roger!"
+bc11509a	{FL20}"Understood."
+d0252130	{FR46}"I'll follow in a Spinner as soon as I've finished|my investigation... Yuki?"
+86d01a76	{FL50}"Yes, understood."
+67efe0d1	{FL30}"Have you found anything?"
+35cf4381	{FR41}"Oh, Lum Cheng... No, not yet...|But it'll be all right. I will save Katsumi..."
+a8c1f461	{FL30}"I see."
+a32bfc0d	{FR43}"Still, that 'great purpose' Katsumi mentioned...|What on earth could it be...?"
+8bf38514	{FR41}"What is it? Finished exploring the building?"
+1a8a847e	{FL50}That's Lebia's booth.|She seems to have shut herself in the Giga Room.
+1757f92f	{FL50}This is our most important terminal.|It controls all of AMP's information.{*}Only Lebia, Chief Isozaki and Director Rally may use it.|Security goes off if anyone else even touches it.
+b922b135	{FL50}This is Kiddy's booth. She doesn't seem to be here.
+c2553fb0	{FL50}I wonder where Kiddy went?{*}"Katsumi, do you know where Kiddy is?"{*}{FR00}"Kiddy?|{wc}Let's see... At the shooting range, maybe?"
+4e25a167	{FL50}Kiddy was at the shooting range, wasn't she.
+d3888fe6	{FL30}That hot-tempered one's seat. I got angry when she|compared me to Katsumi. That was childish of me.
+43ffb5e5	{FL33}But I don't think I'll ever like her much.
+ebddf655	{FL50}This is my booth. It handles contact with the outside:|the public lines, the emergency lines and so on.
+aec32ccc	{FL50}There don't seem to be any new cases.
+4fcff92f	{FL30}That baby-faced one's seat.{*}She didn't seem all that powerful.|I wonder why she's in AMP...
+bf631799	{FL33}They should hire someone more powerful...
+52c9a9d9	{FL50}This is Nami's booth. It has|the radar that watches for Lucifer Hawks.
+939085cf	{FL50}So neat and tidy. That's just like Nami.
+24a11209	{FL30}The seat of the one in the white kimono.|...Her arts aren't the same as feng shui, are they.
+0f5d15f6	{FL30}Is it Japanese "Shinto", perhaps...?|I'm a little curious.
+84d54660	{FL50}This is Chief Isozaki's booth.|He's away on business with the Director.
+4a228894	{FL50}"Katsumi, where did Chief Isozaki|and Director Rally go?"{*}{FR00}"Who knows?{w4} I think only Lebia does."
+1113e775	{FL30}The chief's seat...
+dbf9460d	{FL30}I wonder what AMP's director and chief are like.|I haven't even seen their faces yet.
+5971951f	{FL50}An advertising ship. Which company's, I wonder?|That moai face looks like a company logo, but...
+6be2fe5a	{FL33}That airship is just for advertising?!|Amazing... We don't have any that big in Hong Kong.
+79fe2930	{FL30}This seat belonged to that Katsumi...|They told me to use it until mine is ready...
+11162883	{FL33}It's still full of her things. They look like toys...|They're in my way.
+672ba8fe	{FL48}"...Katsumi.{Wf} I'm so sorry... You did it for me...{>}|{FL43}...I swear I'll save you with my own hands!!"
+3527f427	{FL43}"...Katsumi. I swear I'll save you!!"
+81b65f29	{FL43}"To think that the strongest electronic barrier of all|was broken... Maybe I was too proud, as a Visionaire..."
+745517e1	{FL41}"Once everyone's terminal is running again,|I'll finish up here."
+c256f25e	{FL43}"With Chief Isozaki and the Director away...|Maybe the Lucifer Hawk knew that from the start..."
+4e550052	{FL41}"We'll have to hold a meeting when they get back."
+33a853f7	{FL07}"I'd better take this with me."
+9c8513e4	{FL93}{E1}Obtained "Graviton".
+93e8ce43	{FL07}"There's nothing else to take."
+fa3fc6a6	{FL07}"It's no use. No response at all..."
+c5f52bb4	{FL07}"No good here, either."
+375de72b	{FL16}"No good. The system's down."
+71df17c0	{FL16}"Tch, I'd better take this."
+b31a1134	{FL82}{E1}Obtained "Hand Blaster".
+b34018ce	{FL16}"No more weapons here."
+fed6f1ec	{FL16}"It's no use. I can't do a thing with it."
+90569341	{FL23}"There's no power. The emergency power is out, too."
+93e11563	{FL23}"Why... did this have to happen..."
+1735be5c	{FL27}"I'd better take this along, just in case."
+b08206f0	{FL84}{E1}Obtained "Kirin Blade".
+02adde2f	{FL20}"There's nothing else to take."
+1cd15953	Lebia recovery part initialized!|Please save and restart.
+f980bc4d	This is not the Lebia recovery part!
+702dee4a	{MO}{FR79}<Katsumi, can you hear me?!>
+554f7838	{FL01}"Yuki!"
+ad25ccf6	{FL11}"Yuki! You're all right..."
+bfdc691c	{FR77}<Yes! I'm fine...>{*}{FR79}<But Katsumi! We're escaping in the Simurgh.|Go to the hangar on the top floor! I'll meet you there!>
+2eb36a9b	{FL07}"Roger!"
+c1f30472	{FL27}"Yuki, please be careful. The building's security|system seems to be out of control."
+ca0e24fd	{FR79}<Understood. Over and out.>
+5b3de84e	{FR29}"Hm? Who is it?"
+b23d2aa4	{FL33}"Ah, it's Lum Cheng.{wc} ...Is that Nami?"
+75a25d6d	{FR29}"Yes. Did you come for a shower, too, Lum Cheng?|I'll be done in a moment."
+80b586e4	{FL30}"No, I'm fine."
+cbd1e086	{FR29}"Oh, are you sure?"
+7592c77a	{FL33}"By the way, Nami... Do you always do this now?"
+9c331cdc	{FR29}"Hm? Oh, I shower after each mission.|You get quite dirty in this job, you know."
+13070655	{FL33}"I suppose that's true, but...|what if there are several missions in one day?"
+fa2d9cf7	{FR29}"?!{w8} I take a shower each time...?"
+cd314bff	{FL33}"...Nami, you're a bit of a clean freak, aren't you."
+9894bd82	{FR29}"That's what everyone tells me.|I don't think I am, but..."
+c54fa056	{FL33}"..."
+661e3e77	{FL33}The nameplate on this locker says "Yamigumo".
+83ad2196	{FL50}That's Nami's locker. I've seen inside it:|there are dozens of the very same kimono.
+58cdfa23	{FL30}It says "Yuki"...|Ah, the one with the yellow ribbon.
+de50e147	{FL50}That's my locker. What's in it...?{wf} That's a secret.
+c520cb3a	{FL30}Hm? There's a sticker: "Danger! Hands off!"|Whose locker is this?
+7356097f	{FL50}That's Kiddy's locker.|Opening it carelessly would be a disaster.
+81aa501a	{FR30}This seems to be that Katsumi's locker.|It says so on the nameplate.
+50330728	{FL50}Katsumi's locker. It's like a toy box inside.|Chief Isozaki told her off for it the other day.
+a8337195	{FL50}This is the changing room, complete with showers.|Everyone has a locker of her own.{*}Nami uses it a lot.
+02723a65	{FL51}"How about a coffee, Kiddy?"
+f964b7bb	{FR11}"Oh, {w8}thanks..."
+83614ce0	{FL50}"Please, won't you make up with her already...?"
+3d5a87cd	{FR12}"What, you want me to forgive her for saying that?"
+f2337ef3	{FL50}"But I think it was mostly|a case of 'tit for tat'."
+d2e25b3e	{FR10}"Yeah, I know. We went too far, too."{*}"But she's the one who's sulking and doesn't|want to see our faces... So what can we do?"
+0cc07106	{FR10}"Anyway, it's no use|as long as Lebia keeps herself locked up in there."
+ab4d6c26	{FL50}The terminal where we pick up guns and ammunition.|It's linked to the armory on the floor below.{*}You can get whatever you need|straight from the terminal.
+8de8dc4e	{FL30}This seems to be where you get the practice guns.
+0efd96d9	{FR11}"Yuki, want a go? It's a great way to let off steam."{*}{FL50}"Oh, no... I'm fine, thanks..."{*}{FR14}"You sure? It really does feel great, you know."
+5267aa84	{FL30}So this is where they do target practice.{*}{FR11}"What? So you want a shot after all?"{*}{FL30}"No, I don't plan on relying much on guns."
+d4af0a24	{FL51}"Ninety points... {w8}What an amazing score, Kiddy."{*}{FR15}"My personal best is 98, though.|Phew, I'm off my game today."
+67504ae9	{FL33}Hmm, everybody in AMP is good at shooting.|The average score is pretty high.{*}{FL30}...Well, missing in a real fight would be no joke.
+6cba13da	{FL30}I suppose scores this high come from real battles.
+2947a8c1	{FL50}These targets are only for training against humans.|I pray we'll never need it.
+95b58cea	{FL30}The targets seem to have sensors in them.|They count the hits and record the score.
+16f2279a	{FL30}"Target practice?"
+243f2d1c	{FR11}"You bet! Wanna join me?"
+a663201e	{FL33}"I'd rather not."
+2c086504	{FR10}"Sorry I snapped at you earlier."{*}"We'll be working together from now on,|so let's get along."
+c813e33e	{FL30}"I don't care either way. I'll just do what I can."
+30b90b9b	{FR12}"Man, you are one obnoxious brat!"
+e661c279	{FR10}"What? So you wanna join me after all?"
+2c49aaf2	{FL50}This is the relaxation booth. Visitors who are|here for the Director often wait here.
+06c60660	{FL30}A waiting room, I suppose...
+08d09646	{FL50}We're on the 25th floor.
+0fe0d9b4	{FL30}We're pretty high up here.|Let's see... {Wf}The 25th floor, I believe.
+399b0373	{FL50}Drinks machines.|They're free for everyone who works here.
+dc27cc35	{FL30}Free drinks machines, hm?{*}...Oh, they even have oolong tea.|I might try it some time.
+0e5f0104	{FL51}Oh yes, they've just added green tea.|Nami asked for it.
+c937251c	{FL30}I'm not thirsty right now...
+04b2618c	{FL50}I often see Katsumi drinking cola here.
+f1985149	{FL50}Kiddy had some of this coffee the other day,{*}{FL51}"Yuki's coffee is a hundred times better!"|she told me.{*}{FL50}It's always nice when people like it.
+1c65fcb6	{FL51}I think I like this milkshake best.
+d4e3beeb	{FL50}The plants here are holograms.{>}|{FL53}It's a little bit... sad, isn't it.
+4c33f696	{FL30}They have plants here, since it's for visitors.|The other floors are nothing but machines...
+38161e7d	{FL33}Huh? Wait, this is a hologram!{*}And I was thinking how well placed they were|in feng shui terms. They fooled me!
+935d2871	{FL30}So much for the feng shui of this building.
+85348567	{FL51}"Would you like some coffee?"{*}{FLZZ}"Oh, thanks very much...{wf} Th-{w8}that's good!|{wf}The coffee from this machine isn't up to much."{*}{FL51}"Freshly ground beans always taste better, don't they?"
+ed497096	{FL30}"Can I help you?"{*}{FLZZ}"No, I just had some business with the Director here."{*}{FL30}"I see."
+d7012423	{FL50}"Do you have business with AMP?"{*}{FLZZ}"Yes, I'm waiting for the chief...|You wouldn't know where he is?"{*}{FL50}"The chief is... {w8}on a business trip.|He won't be back today."{*}{FLZZ}"What?! Nobody told me that!"
+36a0eec4	{FL54}"Didn't you know?"{*}{FLZZ}"Of course not!{wf} Damn... That woman!"
+956540ff	"Waiting around for nothing is tiring, too..."
+690f99bf	"Damn... That woman!"
+cc41f75a	{FL51}"Nami, would you like some coffee?"
+81bd9e6c	{FR21}"Oh, thank you, Yuki.|I'll have some when I'm done cleaning."
+0ffd8176	{FL54}"Cleaning...? {w8}But it's spotless already..."
+585d109e	{FR20}"When I'm upset, I suddenly feel|I have to clean everything."
+898efeae	{FL51}"Suddenly...? Nami, you've always been a clean freak!"
+9e754db7	{FL52}"Um... About Lebia..."
+cb000b08	{FR20}"It's a good thing the Director and the chief|are away... {w8}With all this..."
+39924319	{FL56}"If they were here, it might not have dragged on so..."
+e8862074	{FR23}"Maybe not..."
+3ee6b896	{FR23}"Sigh... {w4}It feels as if nothing gets tidied up at all..."
+13f0d675	{FL33}"Is this a fancy toy? {>}{FL33}{FR67}...Hallo Kittie...?"
+33e07a26	{FL32}{FR67}"What is this thing..."
+6b16ef7c	{FL34}"An emergency alert...?! I have to hurry!!"
+fe0d6f3c	{FL50}That's Chief Isozaki's desk.|He's on a business trip with Director Rally.
+17d9d2e2	{FL50}"Lebia, would you like some coffee?"
+7cb89539	{FLZZ}Lebia: "I'm busy right now. Bring it later."
+78e4c5a1	{FLZZ}"............"{*}{FL52}"...Lebia? I'm coming in."
+81facd85	{FL34}They say this floor controls the whole AMP building...|I feel traces of a Lucifer Hawk... What happened here?
+01e26e3b	{FL50}That's the emergency way to the hangar.
+652f6a07	{FL30}That looks like the fire stairs. I'll leave it for now.
+86185c45	{FR51}"Oh, just the person I was looking for...|I still have to ask what you like..."
+e08823b1	{FL33}"What I like?"
+46a137d7	{FR51}"How many sugars do you take in your coffee?|Any milk...?"
+9a256f6b	{FL33}"I don't drink coffee."
+a8706199	{FR54}"Eh? R-really?! Um...|What to do... Then how about tea..."
+ef618f12	{FL33}"I only drink oolong tea. And if I want some,|I'll make it myself. Don't trouble yourself."
+91e56b52	{FR53}"...I see."
+5b308cc9	{FL33}"Is something wrong?"
+7819edab	{FR51}"Oh, well... It's just that I love making drinks..."
+3501fee1	{FR51}"If you ever want some tea... just tell me."
+f7315bc2	{FL50}That's where we keep the emergency food.
+01eed711	{FR50}"We keep emergency food on that shelf."
+3ac5e9cf	{FR50}"I say emergency, but Katsumi and Kiddy|seem to eat it as snacks when they drink..."
+2c2e9515	{FL50}The pots and pans are in there.|{wf}Not that we use them much.
+7db3f0c9	{FR50}"The pots and pans are on that shelf."
+f3108092	{FR50}"But hardly anyone uses them."
+c4d43523	{FL50}It says "Beware of fire!"{*}{FL51}Somebody once left the stove on,|so Nami wrote that.
+e5f82766	{FL30}"Beware of fire?"{*}{FR50}"Oh, people kept forgetting to turn off the gas,|so Nami put that up."
+452cf5e6	{FR51}"There are a lot of careless people here.|Beware of fire!"
+2db039ac	{FL50}Katsumi bought this in an antique shop.{*}She loves things from the last century.
+44482307	{FR51}"Oh, isn't that kettle old? I bet we're the only|ones who still use such a thing..."{*}{FL33}"I have the same one..."{*}{FR54}"............"
+faa43461	{FR51}"T-tea tastes wonderful from this kettle... right...?"{*}{FL33}"..."
+46c5722d	{FL54}A-alcohol?! Who brought this here?{*}{FL50}Kiddy? Or was it Katsumi...?|I hope the chief doesn't find it...
+97bb9d45	{FL33}"Wh-why is there alcohol in a police building?"{*}{FR56}"It bothers me, too. I wonder who it was.|I have a pretty good idea, though..."
+7d776c2a	{FR50}"Could we say it's for cooking...?"
+32c46199	{FL50}Tea bags, the extra-large box.|I like coffee better, though...
+882a800e	{FL30}"This is... a box of black tea."{*}{FR50}"Oh yes, did you know that oolong tea and|black tea are made from the same leaves?"{*}{FL33}"What? You're joking!"
+8327b533	{FR50}"It's true. Green tea comes from the same leaves, too.|It's only made in a different way."{*}{FL33}"...I never knew that."
+9d61c116	{FL30}Same leaves or not, I still prefer oolong.
+0cd9cad2	{FL00}The manual switch should be...
+c2adf8cc	{FL03}Mmmgh, ngggh... S-stuck!
+6f208400	{FL20}It should open once I cut the circuit...
+1f5148b1	{FL23}Oh, there's no wiring on this side.
+f0883283	{FL10}All right, I'll force this one open, too!
+502a1026	{FL13}Damn, it won't open...
+35bfe63b	{FL08}"It's no use. I don't see anything like a lever..."
+d3f73b08	{FL20}"This bulkhead seems to be the kind that's|released from some control room."
+b4625b1f	{FL16}"Tch, no lever, no button...|Not even a gap to pry it open with."
+43fa8e0b	{FL00}This room...? There's a switchboard...
+ed0cf5a8	{FL20}Oh, a switchboard! If I use this...
+4e585b86	{FL10}What a messy room this is...
+f42ef6e5	{FL00}"I don't see a handle or a manual lever."
+fb3d2dd6	{FL10}"There's nothing. It's just a slab of metal."
+a7884d08	{FL20}"This bulkhead has to be unlocked by remote control."
+51d2eac6	{FL03}Hm? It's open... Was it that switch?
+95203adc	{FL23}Oh, it's open...
+737a8cb1	{FL13}Hm, it's open. Looks fishy to me.
+9b93bdef	{FL05}Ah, the floor gave way!{>} {FL07}We can get down from here!
+808502ed	{FL25}Ah, the floor...{>} {FL27}It looks like we can get down here.
+c902c5f1	{FL14}Whoa! The floor gave way!
+3a915b2f	Please head for the hangar.|Our only way out is the Simurgh.|I'm on my way there, too.
+55e4b7e8	Please hurry... Get to the hangar...
+eea3482e	We have to get out of here, quickly...
+e0f3023d	{FL04}"I can't believe it... The main computer, taken over...|Do you mean Lebia betrayed us?"
+fe5fa9ee	{FR16}"And now Lucifer Hawks, too... Damn it, Lebia...|What the hell's happened to you...?"
+1273cc66	{FL24}"Lebia... This can't be true... You must have been|caught up in some kind of plot..."
+bc6b2c8a	{FL00}The Simurgh's hangar is on the top floor.|There's no point in going down.
+98e71114	{FL10}Not down. We're going up.
+0aae935b	{FL20}Quickly, let's get to the hangar on the top floor.
+33c8a942	{FL00}We have no business on the lower floors.
+7155a3b8	{FL10}Looks like we can't go down from here.
+067bb9c7	{FL20}There's nothing down these stairs, you know?
+97538c78	{FL07}"This lock is a generation old... You do it like this..."
+d88e2ddf	{FL14}"What kind of lock is this?|Never seen one like it."
+d7c85370	{FL23}"Oh... What an old-fashioned manual lock...|{w8}How does it work, I wonder?"
+05cfb739	{FL03}"Hm...? {w8}This manual lever won't budge at all."
+2a04824d	{FL10}"This lever's rusted stuck......{wf} {FL17}Hnngh!"
+7c238524	{FL20}"Mmm...{>}{FL28} Phew. This lever seems to be rusty."
+c89d3e5a	{FL00}"Um... {w8}This goes... {w8}like this...
+713201c8	and hold this..."
+e7276cb1	{FL10}"Let's see... {w8}This goes... {w8}like that...
+1c36ad39	{FL17}...Aargh, damn it! {w4}What a mess!"
+2b8af852	{FL23}"Um... {w8}This goes... {w8}like this...
+9ae15289	{FL20}If I hold this..."
+8c3ffb4c	{FL07}There's no use going back. Let's hurry on.
+b96232a8	{FL10}That's the office floor. The hangar's upstairs.
+cdd3221f	{FL27}The hangar with the Simurgh is upstairs. Let's hurry.
+5df14f61	{FR20}"Every system in the building is down.|The emergency bulkheads must be closed from here on."
+0274b573	{FL16}"Then what do we do?!|We have to go through here to get to the hangar, right?"
+617c86da	{FL07}"Kiddy, calm down.{>}|{FL00}Nami, can't this kind of bulkhead be opened by hand?"
+7c1ab839	{FR20}"Yes, I think so..."{*}{FL10}"Then what's the problem?"
+8c2c83c6	{FR22}"No, it may not be that easy... Some of them|may only open from the control room."
+8d77c5f7	{FL07}"Then we'll just have to go to that control room."{*}{FL12}"All right! That settles it, let's get going!"
+6391b527	{FR22}"Kiddy, please wait!"
+b6e69a02	{FR22}"I sense a Lucifer Hawk."{*}{FL12}"Tch! I'll make it sorry it came!"{*}{FR07}"A Lucifer Hawk... {wf}Time for Grosspolliner."
+f5bd8ba8	{FLZZ}{FRZZ}-Note- Katsumi can now equip {C2}"Sword King Grosspolliner"{cr}.|Press {PA} to open the weapon screen.
+f72aedef	{FL01}"Lucky!|I think I can get the floor plan from this terminal."
+41f27718	{FL11}"All right! I got the plan of this floor."
+61e5b075	{FL26}"This is the plan of this floor!|Now we can escape without getting lost."
+cdfbdab5	{FLZZ}{E0}Obtained "Map".
+114ce276	{FL00}"That must have been the manual bulkhead release."
+bbf47570	{FL10}"What's that shaking?"
+3fe0943b	{FL20}"A bulkhead has opened somewhere, it seems."
+9816107e	{FL00}"The bulkhead is open."
+9fafd8b5	{FL10}"This switch opens something."
+4b445f04	{FL20}"This switch seems to open a bulkhead."
+c303ad32	{FL00}"It sounds like a bulkhead opened somewhere."
+2d611656	{FL10}"All right, that's one more way through."
+8178d147	{FL20}"Another bulkhead seems to have opened."
+7d5695cb	{FL01}{FR11}"Yuki!"{*}{FL20}"You're safe..."
+01de0686	{FR51}"Katsumi! Kiddy! Nami!"{*}{FL00}"Let's get out of here in the Simurgh, quickly."
+ce156ef0	{FL00}"This one's a problem."
+f295becb	{FR27}"I don't think it will open, even on manual."
+a54d37d1	{FL16}{FRZZ}"No choice, then... I'll smash it!!"
+fca97da3	{FL04}"I can't believe it... The main computer, taken over...|Do you mean Lebia betrayed us?"
+92187f55	{FR16}"And now Lucifer Hawks, too...|Damn it, Lebia... What the hell's happened to you...?"
+3dc9406b	{FL24}"Lebia... This can't be true... You must have been|caught up in some kind of plot..."
+b01dcd44	{FL00}"Now we can go on."
+6e933ea9	{FL10}"That should've opened a bulkhead somewhere."
+e2c9950f	{FL20}"That should have opened a few bulkheads."
+bc28103b	{FL10}"It's a switch that opens bulkheads."
+8efd1617	{FL20}"This is the switch that opened the bulkhead."
+dab2cc7c	{FR13}"What the hell is this place?"
+f7eb9b7f	{FL00}"An air duct, it seems."
+f8a4b6ac	{FLZZ}{FRZZ}"Eeeeeeeek!"
+50e9ef67	{FL07}{FR16}"Nami, what's wrong?!"{*}{FRZZ}{FL25}"A r-r-rat!"
+10d11137	{FR15}"Oh, man..."{*}{FL28}"We have to go through here...?"
+9c5dba25	{FR15}"Nami... Of course we do..."{*}{FL06}"Come on, let's go."
+75d0ce5e	Wrong message table!
+160ede29	Bug report
+b2127181	Zesso
+55e0a065	Sword King Grosspolliner
+f56488ab	Gigelph Plate
+5d141d75	Talisman of Byakko
+4a009938	Talisman of Seiryu
+249de311	Talisman of Genbu
+6c5ade2b	Talisman of Suzaku
+21e8830b	Wakamizu
+15119acb	Graviton Launcher round
+91f6307b	Graviton round
+872a94f1	Hand Blaster round
+340b9df1	Explosive Amulet
+b9aba132	Thunder Amulet
+16ecb082	White Tiger-Blade
+a4f49d74	Kirin Blade
+7be3a0a0	Protective Dagger
+29ffaa57	Sonic Blade
+977bd56c	Dagger
+7c1ebe25	Stun Stick
+97f23679	Blast Knuckle
+f8f7fbdc	Stun Knuckle
+b67cb523	Power Assist
+6b6ccb53	Bare hands
+5a8b9078	{E0}Obtained "{%s} (x{%s})".
+458df6b1	{FL07}"This presence is{S6}..."{ED}
+572fa80e	{FR27}"There's a great disturbance of ki{S6}|in the whole building..."{ED}
+a6ae2f02	{FL07}"We're too late{S6}..."{ED}
+905238b0	{FRZ-}{FL10}"Yuki, {W9}you go back to the Simurgh|and keep track of where we are."{ED}
+2322aacd	{FR55}"Understood."
+03235623	{MO}{FR79}<Katsumi, can you hear me?>{ED}
+ef2121cc	{FL00}"Okay! I hear you."{ED}
+be073e6b	{FR79}<Katsumi, Lebia's apartment is|on the 25th floor, at the very top.>{ED}
+d6bc16b3	{FL10}"Got it. Right at the top."{ED}
+bb23024a	{FL20}"Yuki, what about security?|It shouldn't be easy to get into Lebia's apartment."{ED}
+9887ccd8	{FR77}<Right. I'm accessing the building's security system|with Lebia's password now.>{ED}
+bf0f4605	{FL07}"So it'll be open by the time we get there."{ED}
+288669b4	{FR77}<Yes.>
+61a0ca69	{MO}{FR79}<Katsumi, that elevator only goes to the parking garage.|Lebia's apartment is.{wf}.{wf}.on the 25th floor.>{ED}
+d716ef5c	{FL01}"Thanks, Yuki."
+ffa6a6c2	{MO}{FR79}<Kiddy, that elevator only goes to the parking garage.|Lebia's apartment is.{wf}.{wf}.on the 25th floor.>{ED}
+29c16dd7	{FL11}"Okay, Yuki!"
+4981feb2	{MO}{FR79}<Nami, that elevator only goes to the parking garage.|Lebia's apartment is.{wf}.{wf}.on the 25th floor.>{ED}
+8b417871	{FL20}"Understood."
+253cbed9	{MO}{FR77}<That apartment seems to be vacant.>{ED}
+297803a9	{FL03}"Then there's no need to go in."
+7b882550	{FL10}"Seems to be locked.|I could smash it, but I'd better not."{ED}
+f3769752	{MO}{FR77}<Exactly. You'd only have more reports to write.>{ED}
+7782b734	{FR06}"Hah, Yuki got you there!"{ED}
+a194413b	{FL12}"Shut up!"
+6470f3bd	{FL25}"Yuki, what about this apartment?"{ED}
+923c6886	{MO}{FR77}<It's vacant. I don't think we need to check it.>{ED}
+a4d3932d	{FL21}"Understood."
+aea2a707	{FR77}<That apartment seems to be vacant.>{ED}
+2030812d	{FL10}"Seems to be locked.|I could smash it, but I'd better not."{ED}
+47ff7501	{FR06}"Wise choice. Ralph wouldn't like you like that."{ED}
+8f9cb90b	{FL12}"Shut up, Katsumi!"
+2d3b2014	{FR77}<It's vacant. I don't think we need to check it.>{ED}
+e7e149d4	{FL00}"This one's...{wf} locked."
+c0cba429	{FL10}"We'll be here all day if we try them one by one."{ED}
+81cf98e2	{MO}{FR78}<There are about a hundred of them, I believe...>{ED}
+77caf92a	{FL15}"You're kidding..."
+f9986d3f	{FL20}"I don't sense anything from this apartment."
+886d7aad	{FL04}"Phew. We'll never finish if we check every single one."
+d8533dde	{FL10}"Locked? I could break the lock and go in,|but there's no end to it, so I'll leave it..."{ED}
+63a25815	{FR06}"And if there were an end to it, you'd break it?"{ED}
+e9d065f7	{FL16}"Did you say something, Katsumi?!"
+5f0ac5ff	{FL23}"How many apartments are there in this building?"
+eecead0a	{MO}{FR77}<There's nothing unusual in any of the apartments|past that point.>{ED}
+5557c014	{FL00}"Thank you, Yuki."
+15cc0b11	{FL10}"So there's no reason to go any further."
+87f7cff9	{FL20}"Understood. That's a great help."
+6c1fde08	{FR77}<Katsumi, you're surprisingly thorough.>{ED}
+1927973e	{FL06}"'Surprisingly'? How rude. I just want to see everything|with my own eyes, that's all."
+fb530248	{FR77}<Wow, Kiddy, you're quite thorough, aren't you.>{ED}
+00c31d9c	{FL11}"I may not look it, but I'm one of the|most thorough people in the whole department."{ED}
+cd02220b	{FR77}<Pfft... Hee hee hee...>{ED}
+0901fb50	{FL15}(It's not that funny...)
+f0b9544f	{FR77}<Nami, you really are thorough.>{ED}
+95e2bc76	{FL20}"Not especially. Even if you know nothing's wrong,|you still want to see for yourself, don't you?"
+96cb6cb1	{FL07}"It's properly locked."
+9cc6f229	{FL10}"Looks like they locked up properly|before they evacuated."
+fd8b2e8a	{FL27}"It's locked. This person stayed calm and locked up,|even in an emergency."
+25fe42fc	{FL07}"There seems to be nobody inside."
+ca6a8522	{FL10}"There shouldn't be anybody inside."
+d39e8459	{FL27}"The residents should have been evacuated."
+76faa7e3	{FL00}"That's the changing room. Let's look elsewhere."
+d08a1da8	{FL10}"That's the changing room. Not what we're after."
+395ae975	{FL20}"That's the changing room.|I don't sense any evil presence."
+38524a03	{FL00}"That's the changing room. {>}|{FL06}I can't wait to have a shower and freshen up."
+5653cd3a	{FL10}"Isn't that the bathroom?"
+ec1dbb0f	{FL24}"Phew. I'd love to go home and take a shower."
+bf74b1f7	{FL00}"That's the changing room. No need to check it."
+311cf6ce	{FL10}"That's the changing room or something."
+70e7f48c	{FL20}"That's the changing room.|I don't sense any evil presence."
+e1aa4f17	{FL00}"That's the changing room, with the shower behind it."
+200e0611	{FL20}"That's the changing room.|I don't sense any evil presence."
+c796aeed	{FL00}"Every apartment in this building|has much the same layout."
+51499380	{FL10}"No need to check there. Probably."
+3b3800f1	{FL20}"That's the changing room,|and the shower is behind it."
+4c924740	{FL00}"I think the pool's that way. I'd love a swim,|but this is hardly the time."
+fd4b7f20	{FL10}"That's the pool? I'd like to get this over with|and go for a swim."
+2dc7006b	{FL20}"That's the pool. Somehow, I only have|bad memories of pools..."
+c759ce1b	{FL07}"Who on earth did this...?"
+f39f9679	{FL16}"Damn! Somebody's one step ahead of us!"
+ffa03bb0	{FL27}"To put up such a powerful barrier...|Who could it be? {wf}And why...?"
+63c98bd7	{FL00}"The barrier is a little weaker now."
+4da91d90	{FL10}"Looks a little thinner to me."
+cd3aa4ca	{FL20}"So that Lucifer Hawk really was a source of its power."
+1b552203	{FL07}"The barrier isn't gone yet."
+45f19036	{FL10}"Looks like we still can't get through."
+b8ba950a	{FL20}"There must be another Lucifer Hawk somewhere|that feeds the barrier."
+40a23954	{FL00}"The barrier's gone at last."{ED}
+95ad0344	{FL10}"Looks like that barrier's finally gone."{ED}
+ee3c7c2b	{FL20}"Now we can get into Lebia's apartment."{*}"I sense something strange inside Lebia's apartment.|{>}{FL27}Let's be careful."
+fd0c3a41	{MO}{FR79}"Katsumi!"{ED}
+74384b59	{FL07}"What is it, Yuki?"{ED}
+6df1dd2d	{FR79}<It's about the hallway you just passed.>{ED}
+e3cb8d0a	{FL00}"Oh, you mean where it split?"{ED}
+6263ba8f	{FR79}<Yes, I'm picking up unusual energy at the end of it.>{ED}
+6b20a9b3	{FL07}"Okay, I'll go and see."
+43cfd68a	{MO}{FR79}"Kiddy!"{ED}
+c43f1256	{FL12}"What is it, Yuki?!"{ED}
+d1e4d47a	{FL14}"Oh, you mean where it split just now?"{ED}
+a98dc95a	{FL16}"Roger, I'll check it out."
+0c456038	{MO}{FR79}"Nami!"{ED}
+4be2fcea	{FL27}"Yuki? What's the matter?"{ED}
+5969e02f	{FR79}<Oh, it's just...{wf} The hallway you just passed.>{ED}
+bb302540	{FL26}"Yes, you mean where it split?"{ED}
+35872613	{FR79}<Yes. I'm picking up an energy reading at the end|that worries me a little...>{ED}
+7a97ba25	{FL20}"I understand. I'll go and have a look."
+b16dbfca	{FL07}We have to find out what's behind that reading of Yuki's.
+e2373dbb	{FL16}I just walked past before, but is there something|back there?
+9df4bb76	{FL27}I wonder what that strange energy reading|Yuki mentioned could be?
+c713f179	{FL07}We're done on this floor.|We have to get to the next one, quickly.
+d4ea78ec	{FL11}There's nothing left to do on this floor.
+bf01c28a	{FL23}"We have to hurry to Lebia's apartment."
+6d2bd95d	{FL87}{E1}Obtained "Stun Knuckle".
+31097b2a	{FL07}"What {Wf}is this...?"
+ce85cdb7	{FL14}"I've got a bad feeling about this..."
+fe9251b6	{FL27}"It seems to be a magic circle that calls Lucifer Hawks.{>}|{FL27}Anyway, {Wa}I'll try to undo it."
+ad3fe7b7	{FL20}"I still feel something evil...|There must be more of these magic circles."
+3bd3a235	{FL07}"There's a magic circle here, too."
+778d5c77	{FL16}"I knew there'd be another one{S8}..."
+8159ce35	{FL20}"A magic circle has been drawn here.{>}{FL27} I'll undo it now."
+26983871	{FL25}"The presence is still there. There must be another|magic circle somewhere. Let's look for it."
+575c0d04	{FL07}"Nami, {W9}please."
+8fc4a545	{FL17}"Nami, {W9}it's all yours."
+4c8f1c98	{FL27}"This is probably the last magic circle. {Wf}Leave it to me."
+65426b52	{FL21}"The presence of the Lucifer Hawks is almost gone.{>}|{FL27}Come, let's hurry on!"
+60dd9abb	{FL02}"A Lucifer Hawk...!"{ED}
+bd4c5308	{FR16}"Looks like we have to take it down."{ED}
+e13f31a3	{FL27}"So it would seem."
+de5c991a	{FL07}"Here, too...!"{ED}
+7b2a2227	{FR12}"No big deal. We just smash it!"{ED}
+3e4ef9c4	{FL22}"Don't let your guard down. Let's be careful!"
+ad740cd9	{FL16}"There's one here, too!"{ED}
+cf56403f	{FR07}"Everybody ready?!"{ED}
+fd39a8ec	{FL27}"Yes!"{ED}
+163985be	{FL16}"Bring it on!"
+226efd84	{FR27}"A Lucifer Hawk!"{ED}
+8d436bcb	{FL07}"That makes four of them..."{ED}
+14701b15	{FR16}"Come on, as many as you like!"
+cff912b0	{FR16}"Sheesh, how many of 'em are there?!"{ED}
+cd072156	{FL27}"The ki is getting weaker.|I think this should be the last one..."{ED}
+8165ac1a	{FR07}"Everybody, here we go!"
+ab7e62ef	{FL01}"Oh? That takes me back. Books on CD-ROM.|Hamlet... Othello... It's the complete Shakespeare."
+a32cda28	{FL11}"Wow, there's a lot here I've never even seen.|They're PC books, I guess..."{*}{FL14}"Birds of a feather, eh? ...Tech geeks, both of 'em."{ED}
+59ba0328	{FR78}<...Oh, Kiddy, honestly.>
+9cdfb800	{FL20}"What big discs. What could they be?"{*}{FL25}"My... there's not a speck of dust on them!|I'd like to meet the person who lives here."
+26b5f6a4	{FL01}"'Kojien dictionary, 1st, 2nd, 3rd... 7th edition'.|What a collection... Every revision is here."
+3e0705a1	{FL10}"'Beginning D', 'Beginning D: Applied',|'Beginning D: Advanced'...{>}{FL15} Is this guy collecting 'em?"
+9c91359d	{FL20}"It seems this person can't rest|without owning every volume of a series."
+d6ea4c1d	{FL00}"'4,000 Years of Chinese Herbs', 'Home Medicine|for All'... A health fanatic must live here."
+bbb7ba4d	{FL11}"Nothing but books that look good for your health."
+feffec4f	{FL20}"'Rats: 100 Ways to Get Rid of Them'...?|Maybe I'll read a little before we go."
+4848eb87	{FL00}"'I can't be parted from yolk...|Love, White'...{>}{FL03} What is this?"
+9fda7a7e	{FL10}"Uh, let's see... 'I can't live without yolk...{>}|{FL14}Love, White'...???"
+fbe52e07	{FL20}"'I want to be mixed up with yolk...|Love, White'...{>}{FL21} The answer is an egg."
+13736141	{FL00}"'Intro to Economics', 'Calligraphy for Beginners',|'My First...'{wf} {FL05}They're all beginners' books!"
+c07aa0af	{FL10}"'Demon Physicist: Beginners', 'Piano for Toddlers'...|Probably the type who buys any book in sight."
+4cffb9c0	{FL20}"Beginners' books on every subject there is."{*}"...And only beginners' books. That means...{>}|{FL27}whoever lives here must get bored very quickly."
+b0c9cb90	{FL00}"What's this? 'Our Back Muscles'? 'Sexual Posing'...?|It looks like a photo book."
+fd347572	{FL14}"'Bewitching Pecs!', 'Miracle Muscle Power'...|{>}{FL15}...I don't wanna look inside."
+74334335	{FL25}"..............................|This person seems to have rather special tastes."
+c12b2cdc	{MO}{FR78}<...!! Y-you can't, Katsumi!|Th-that book is...>{ED}
+9a1dc697	{FL01}"What is it, Yuki...? Oh, are these real...?{wf}|They must be fake. That big, and they don't even sag."
+245088da	{FL11}"...Whoa... Amazing... Ooh!!"{*}"Nice body. Heh, but if that's all she's got,|I'm way hotter."{ED}
+42013272	{FR78}<...Oh, Kiddy, please, let's just go.>
+17268f67	{MO}{FR78}<......!! Y-you can't, Nami!|Th-that book is...>{ED}
+501ab912	{FL27}"...How {wf}i-indecent...|{>}{FL23}Is this the kind of thing gentlemen enjoy...?"
+e7108767	{FL00}"'Miracle Shiitake Yogurt', 'A Healthy Family with|Shiitake Yogurt'... Shiitake yogurt? Sounds fishy."
+57a574c8	{FL10}"'Slim down fast! Wonder Mushroom DIET! GO GO!'|Hmm, a diet, huh... Not something I need."{ED}
+e6a8d7e3	{MO}{FR77}<...I envy you.>{ED}
+118439ab	{FL11}"...Then get yourself turned into a machine, too, Yuki.|Your whole body."{ED}
+0f92393e	{FR78}<...I'm sorry...>{ED}
+34828fd0	{FL13}"...My bad. That was too much. Sorry."{ED}
+dc13a9fb	{FR78}<No, it was my fault.>{ED}
+74f7b41c	{FL10}"Man, there's never anything decent in books like these."
+2a235954	{FL23}"There are all kinds, but they're all about health food.|Does it really work?"
+46acc27d	{FL06}"'Mr. Nakano's 55 Laws'.|This was a hit all over the world a few years ago."
+4b7f5886	{FL10}"'Mr. Nakano's Easy Knee Joints', huh...|More practical than most of these..."{*}{FL11}"Hm, hm... All right! I'm having this one!"{ED}
+12bcc6ae	{MO}{FR79}<What are you doing, Kiddy?!|You can't just take it!>{ED}
+2645cf0b	{FL15}"Tch, she caught me..."
+ac728e28	{FL25}"'Mr. Nakano's Great Adventure of Life'...|Oh, I know this book!"{*}"My father once gave it to me...|He told me to learn life's lessons from it!"
+015f3ebc	{FL05}"'Thunder Force 33: The Master's Complete Guide'..."{*}"Th-this is...! The super-rare limited guide to that|legendary shooter! I never thought I'd see one!"{ED}
+036bd5d6	{MO}{FR79}<Katsumi, you're on duty!!>
+820ad4b2	{FL10}"'Nanomachine Medicine Today', huh... Let's see...|...Hm, hm...{>} {FL15}I don't get it."
+204015ca	{FL20}"'The Saint: Mysterious Prophecies', 'Uoga's Great|Prophecies', 'Mr. Nakano: Prophecy Is Inspiration'..."{*}{FL25}"...Hmm, I wonder if a fortune-teller lives here."
+cf081f71	{FL03}"There's something under this plant!"
+95f6d489	{FL10}"Hm? {W9}Something's hidden here."
+68149696	{FL20}"There's some paper under the pot."
+9a62360c	{FL06}"Is this{S8}...{S1} secret savings?"{ED}
+26aebf6d	{FL14}"What the hell's this?"{ED}
+c46f4c36	{FL20}"Oh, what's this...?"{ED}
+3597eccd	{FLZZ}{E0}Obtained "Someone's Secret Savings".
+17fe21f0	{FL00}"There's nothing else here."
+115a8d87	{FL10}"Looks like that's all there is."
+a8ae4aba	{FL20}"There's nothing else."
+55164cc0	{FL00}"What kind of plant is this?"
+0ddd0110	{FL10}"What's this flower called?|It's not like the one I got from Ralph."{ED}
+5d6956f2	{MO}{FR77}<Whaaat? Kiddy, when did he give you that?>{ED}
+81e70944	{FL16}"Yuki! Quit eavesdropping!"
+8259d34e	{FL20}"It's a houseplant."
+71770cfc	{FL00}"This one's an imitation."
+4e960da2	{FL10}"Oh, it's fake. Well, the real ones are expensive."
+88132bad	{FL20}"A very well-made imitation."
+d36d5768	{FL00}"Nothing unusual here."
+6ba5d28c	{FL10}"Nothing suspicious here."
+e542bd11	{FL20}"There's nothing in particular."
+54456ac5	{FL00}"They have houseplants in every apartment."
+d37634af	{FL10}"Just a houseplant. They're in every apartment."
+17fa395a	{FL20}"It's a houseplant. It doesn't seem to be an imitation."
+09f8c904	{FL00}{E1}"I found a golden key!"{ED}
+241dda81	{MO}{FR77}<Really, Katsumi?!>{ED}
+0bc51d3a	{FL06}"Just kidding! It's what always happens in RPGs,|you know."{ED}
+357c3ca3	{FR78}<?!>
+03aa5ee8	{FL10}"Just a pot. Nothing strange about it."
+cb0a5584	{FL20}"It's an imitation plant.|I hear it also works as an air cleaner."
+630c12ea	{FL00}"Nothing in particular here."
+2c75b051	{FL10}"Nothing in particular."
+a1d948de	{FL00}"A houseplant. It's a real one."
+f10bb2bb	{FL10}"A real plant. Bet it cost a fortune."
+8bba5a42	{FL20}"It's a real plant. The real thing is best, isn't it?"
+fca0c561	{FL00}"It looks like a real plant."
+4241d2eb	{FL10}"Nothing unusual, by the look of it."
+77217be5	{FL20}"It's been well cared for."
+e522b33b	{FL10}"Are they watering this thing? It looks kinda sad."
+dee9f07d	{FL20}"It seems to be an ordinary pot."
+222f2fb2	{FL00}"Now I think of it, I don't believe I've watered|my plants at home..."
+3b7a4120	{FL10}"Nothing unusual. Just a plain pot."
+82a44e70	{FL22}"This pot! I-it can't be..."{ED}
+779f258a	{MO}{FR79}<What is it, Nami?!!>{ED}
+13215260	{FL25}"It's the same as mine."{ED}
+e00a8bb0	{FR78}<Please don't scare me like that!>
+fab2392c	{FL00}"In video games, there's always a medal|or something hidden in a place like this."{ED}
+2e7c02e8	{MO}{FR78}<Katsumi, what are you talking about?>
+f4effc24	{FL10}"I don't think you'll find anything there."
+6865dde5	{FL20}"There's nothing in par-- Eek!"{ED}
+caec332f	{FR12}"What is it, Nami?!"{ED}
+cd733036	{FL28}"A caterpillar..."{ED}
+aade8966	{FR15}"I figured it'd be something like that."
+e15ca8f7	{FL00}"Oh, look closely: this is broccoli!"
+79489f59	{FL10}"Hm? Something's weird about this pot."
+5850d947	{FL20}"This is broccoli.|You don't often see it as a houseplant."
+b374dadd	{FL06}"Just kidding! It's what always happens in RPGs,|you know."{ED}
+e60b39eb	{FL20}"It's an imitation plant.|I hear it also works as an air cleaner."
+fc0846aa	{FL00}"Those imitations that turn carbon dioxide into oxygen|are all the rage now. How ironic."
+68ae372a	{FL10}"Didn't they have one of these in Yuki's coffee shop?"{ED}
+96f99d8a	{MO}{FR77}<You remembered!|It's an imitation plant that also cleans the air.>
+098845e1	{FL20}"It's well made, but it's only an imitation."{*}"I hear they're selling very well lately,|but I find that a little sad."
+afee1053	{FL00}"A picture of flowers."
+95fc664c	{FL10}"Nothing special about this picture."
+7ea16e85	{FL20}"What a pretty picture of flowers."
+4d91f194	{FL00}"I've seen this picture before."
+997a9844	{FL10}"They've got this picture in every apartment."
+69e138c7	{FL20}"Everyone in this building seems to like this picture."
+a1bb374b	{FL00}"It's a picture of hydrangeas."
+5a5729ae	{FL10}"Hydrangeas, huh{S6}..."
+42983d70	{FL20}"Hydrangeas in the rain."
+fcbfaf7b	{FL00}"There was a picture of hydrangeas like this one|in another apartment, too."
+4e1dbf93	{FL10}"The people here must really like flower pictures."
+8ed616cc	{FL20}"I never get tired of looking at hydrangeas."
+edbfeb48	{MO}{FR79}"Katsumi! Can you hear me?"{ED}
+388fbfe1	{FR79}<There's something next door, in apartment 1003!>{ED}
+6ceafb1c	{FL07}"Could it be someone who lives there?"{ED}
+05e56310	{FR79}<This case has been upgraded to Third Attraction,|so all the residents have been evacuated.>{*}{FR79}<And its body temperature is below 10 degrees Celsius.|So it's probably...>{ED}
+d3ae1db5	{FL07}"A Lucifer Hawk..."
+1ddb2b49	{MO}{FR79}"Kiddy! Can you hear me?"{ED}
+b29dd19b	{FL12}"What's up, Yuki?"{ED}
+f531afb7	{FL12}"Could it be someone who lives there?"{ED}
+f5eabb63	{FL16}"A Lucifer Hawk..."
+76f73b18	{MO}{FR79}"Nami! Can you hear me?"{ED}
+a43f7c94	{FL25}"Yuki? What is it?"{ED}
+aa9ca495	{FL22}"Don't tell me it's a resident?!"{ED}
+d4d364e7	{FR79}<This case has been upgraded to Third Attraction,|so the residents have all been evacuated.>{*}{FR79}<And its body temperature is below 10 degrees Celsius.|So it's probably...>{ED}
+4ce8b97c	{FL27}"It's a Lucifer Hawk..."
+239d18a8	{MO}{FR79}<Please get next door, quickly!>{ED}
+4b3064e5	{FL07}"Understood."
+0ce8be28	{FL16}"Roger!"
+87e9d056	{FL27}"Understood. I'm on my way!"
+e7eea068	{FL00}We're done on this floor.
+f05c94de	{FL10}There's nothing left to do on this floor.
+b8ef39dd	{FL23}We have to hurry to Lebia's apartment.
+70d5a3e4	{FL07}"It won't open. Let's look elsewhere."
+327c3ec7	{FL16}"Ngh, it won't open. Let's try somewhere else."
+5e3bad75	{FL27}"It doesn't seem to open."
+3cf6683d	{FL00}"This is{S8}... a floor plan."
+c495373f	{FL10}"Looks like a plan of this floor."
+ae0233bc	{FL20}"It's a plan of this floor."
+682d9108	{FLZ-}Obtained "Map of Lebia's Building, 15F".
+8546c97e	{FL03}"Hm? Something doesn't feel right.|Is it leaning a little?"
+c75f0169	{FL10}"Just a bookcase. Looks normal to me."
+81b384a9	{FL20}"Oh?{Wf} ...This bookcase is leaning.|Kiddy, could you move it for me?"
+f0dba949	{FL90}{E1}Obtained "Sonic Blade".
+b97fff91	{FL86}{E1}Obtained "Talisman of Seiryu".
+cb7085ba	{MO}{FR79}<Katsumi! I'm picking up strange data|from behind that wall!>{ED}
+74e00bcd	{FL00}"Behind this wall?"
+febf976b	{MO}{FR79}<Kiddy! I'm picking up strange data|from behind that wall!>{ED}
+3e7f47da	{FL16}"Behind this wall, huh...{wf} Leave it to me!"
+a84b3039	{FL20}"What is it? I sense an evil presence."
+4c4fc873	{FL00}"That one goes all the way up to the roof."
+5c285c04	{MO}{FR77}<Kiddy, above here there's only the roof.>{ED}
+ccecc29b	{FL14}"Oh, right..."
+9af9ddd3	{FL20}"That elevator goes up. Above here is only the roof."
+7f3fdbe3	{FL07}"What's this...? {wf}A powerful sealing barrier?!"{ED}
+161239ed	{FL16}"Ngh... Yuki!"{ED}
+a2d3d3ae	{MO}{FR79}<I'm analyzing it. Please wait a little.>{ED}
+b4337d63	{FL27}"This is... the evil ki of a Lucifer Hawk...?!"{ED}
+6202fc0e	{FR79}<The analysis is complete.>{*}<It seems to cancel out the laws of physics.|In other words...>{ED}
+52131f87	{FL07}"It's a magic barrier."{ED}
+46416cdc	{FL22}"To cast such a powerful seal, there must be|several sources of power. {wf}Yuki!"{ED}
+9057474e	{FR79}<Right. I'll check...{wf}...{wf}...{wf}|Yes, I see several powerful sources.>{ED}
+3c9cde14	{FL12}"Where are they?!"{ED}
+806e79a6	{FR78}<I'm sorry. I can't get their exact positions.>{ED}
+3069a0a1	{FL07}"That's all right. Just tell us roughly."{ED}
+ebe801ff	{FR79}<The 5th, 10th, 15th and 20th floors...{wf}|and the 25th,{wf} the one you're on.>{ED}
+7df39a31	{FL16}"Good. If there's one right here, let's start with that!"{ED}
+c1b23739	{FL07}"Yuki, back us up when the fighting starts."{ED}
+2792b58b	{FR79}<Roger!>
+2499d31b	{FL05}"...Louie?!"{ED}
+806efe3f	{FR16}"! ...Is he possessed by a Lucifer Hawk?!"{ED}
+3b6ef627	{FL22}"He's attacking!"
+7a1d101b	{FL12}"Hey! {Wf}Louie!"{ED}
+da57c55a	{FL02}"Explain yourself!"{ED}
+a1a37b09	{FL22}"What's the meaning of this?!"{ED}
+a45f9de3	{FLZ-}{FR61}"The technology Lady Lebia developed, for copying magic|and people electronically, has been used|by the Lucifer Hawks."{ED}
+3937c9b8	{FL14}"What? {Wf}What the hell... {W9}is he...?"{ED}
+a627879d	{FR61}"Lady Lebia used herself as the test subject. She let|the Lucifer Hawk have that data, and in return she|received the finished copying technology."{ED}
+ca774499	{FL05}"What did you say?"{*}"Then... Lebia made a pact|with a Lucifer Hawk?!"{ED}
+fd241388	{FL24}"And so the Lucifer Hawk gained control of Lebia,|and AMP headquarters was taken over{S8}..."{ED}
+c59d221a	{FL16}"Oh, man..."{ED}
+2afb2e84	{FR52}"This is terrible! We have to save Lebia, quickly..."{ED}
+2926ebea	{FL08}"Save her?{Wf}|But Lebia did this of her own free will, didn't she?"{ED}
+189991e5	{FR56}"How can you say that... Katsumi..."{ED}
+bdb66f46	{FRZ-}{FL12}"Hey, Louie! Your mistress is in deep trouble!|Do something, damn it!"
+09b95134	{FR63}"{wf}Le{wf}bia... {wf}I{wf} love{wf} you..."
+1b323ff9	{FRZ-}{FL05}"What was that?"{ED}
+cf4dadff	{FR54}"That's him! {Wf}That's who I saw in the Giga Room!"{ED}
+60188ddc	{FL16}"What?!{Wf}|You mean that guy's got something to do with it?!"{ED}
+c5c7e740	{FRZ-}{FL05}"Louie!{Wf} Show us the data on the man in that hologram!"{ED}
+e5e87068	{FL12}"What are you waiting for?!{Wf} Hurry up!"{ED}
+dddfa227	{FR61}"I cannot."{ED}
+40567cf3	{FL16}"Whaaat?! Why not?!"{ED}
+e7082fdc	{FR61}"It is protected...{W9} However, I believe this man|is the key to saving Lady Lebia."{ED}
+012e7bef	{FL07}"What do you mean? Louie..."{ED}
+926d562b	{FR61}"This is part of the memories|that Lady Lebia moved into me."{*}"Kiddy broke the protection for a moment just now,|but I cannot show you any more."{*}"The protection is very strong..."{ED}
+65d35fb7	{FL52}"What do you mean...{W8} she moved her memories?"{ED}
+a7cb75b4	{FR61}"Exactly that. Lady Lebia turned her own memories|of this man into data, and left them in my care."{*}"That is all I know.|All of her feelings are sealed inside that data..."{ED}
+a583a67a	{FL05}"She left her memories with you...?"{*}"Turning your own memories into data and moving them|to a computer...{Wf} What was she thinking?!"{ED}
+d152be81	{FL12}"Hah! So that's the power of a mighty Visionaire, huh!"{ED}
+2c29d10c	{FR56}"Please stop! Don't say it like that...!{>}|{FR52}Hurry! {Wf}We have to save Lebia, quickly..."{ED}
+ecae68bd	{FL23}"But how do we save her...?"{ED}
+5fec82df	{FLZ-}{FR61}"My mind is still linked to Lady Lebia's."{*}"If you could dive back into her mind and free it from|the Lucifer Hawk's control, then perhaps..."{ED}
+98117c38	{FL12}"Hey! Louie! We're just ordinary people here...|not some high and mighty Visionaire|like your mistress..."{*}{FL17}"So what the hell do we do?!"{ED}
+02211d6d	{FR61}"Katsumi could do it..."{ED}
+5212024d	{FRZ-}{FL03}"Huh?"{ED}
+1a19667b	{FL14}"What do you mean?"{ED}
+858e26e3	{FR61}"I have been linked to Katsumi|for some time now. {W8}And so..."{ED}
+4d18a6a9	{FRZ-}{FR55}"!{Wf} It's the ring, Katsumi!"{ED}
+07f8b8a9	{FL03}"Of course... It might just work...|This ring... It's connected to you, isn't it..."{ED}
+d4594a44	{FR61}"Yes. The ring can stand in for an implant."{*}"If you can match the timing with which data is sent|to me, a reverse dive may be possible."{ED}
+42002eb6	{FRZ-}{FL16}"To get Lebia back... and AMP headquarters, too...|this is the only way, huh..."{ED}
+361b57b2	{FR27}"We have no choice."
+9cff9078	{FL06}"Yuki... You'll watch the timing of the data|and press the switch..."{ED}
+d3cfe447	{FR55}"Yes. {Wf}I understand."
+c437f991	{FR61}"Lady Lebia's research on artificial personalities..."{*}"Its true purpose was to make a copy of Katsumi, and so|free her from her fate as the key to Nemesis."{ED}
+e48df591	{FL04}"...Louie?!"{ED}
+e8254306	{FR61}"Please... Please save Lady Lebia."{ED}
+e784af7d	{FL07}"I will... {Wf}Louie."
+a6f1286e	{FR50}"Synchronized with Lebia's mind.{>}|{FR55}...Reverse dive, {Wf}starting now!"
+d1fb1101	{FR51}"We did it! You did it...!!"{ED}
+c38f4f2a	{FL26}"Yuki...!"{ED}
+17e28e8b	{FRZ-}{FL11}"Lebia... Damn you... You had us going there..."{ED}
+296d8ea3	{MO}{FR73}"Kiddy... Everyone..."{ED}
+9bb1a3f1	{FRZ-}{FL56}"Katsumi, what's the matter?"
+16d8fcdf	{FL16}"Wh-what the?! Two Katsumis?"{ED}
+c44ceb1e	{FR54}"The artificial Katsumi that Lebia made...!"{ED}
+9afe69b1	{FLZ-}{FR75}"What?!{W8} No!{W8} Everyone...|Don't let it get near Katsumi...!!"{ED}
+01ed36ad	{FL14}"What was that? Lebia..."
+1dcbb938	{FL17}"Katsumi?!"{ED}
+0511c85c	{FL22}"Katsumi?!"{ED}
+161d3e2a	{FR52}"Wh-what's happening...?!"{ED}
+230bf98c	{FLZ-}{FRZ-}{S2}<You will keep your promise... Katsumi Liqueur...|{w8}You will take her place...{w8} We'll be taking her,|ladies of AMP...>{ED}
+7b0d1d62	{FL17}{FR75}"Katsumiii!!"{ED}
+de7bbad7	{FRZ-}{FL22}{FR54}"Katsumiii!!"
+14b25277	{FR51}"We did it!!!"
+3e8000de	{FL15}"What are you doing, Yuki?!"{ED}
+32e5fcf7	{FL21}"You can do it...{Wf} Yuki..."{ED}
+26635067	{FR53}"S-sorry!"
+90ee6260	{FL23}It won't open. It seems we can't get through there.
+0c4c5860	{FL13}Ngh, it won't open. Let's try somewhere else.
+5486a2a6	{FL32}Hmm, that's a sturdy bulkhead.
+e566054b	{FL16}"Seems to be locked. Even I can't force it."
+1b55483f	{FL33}"It won't open. It must be locked."
+52a5efee	{FL20}"...It won't open.|We seem to need some kind of key."
+2fc991d8	{FL16}"Tch, it's locked. {Wc}Even I can't force it."
+56a84efd	{FL34}"It won't open... {Wc}An electronic lock...?"
+a6a8fb61	{FL27}"...{Wc}...{Wc}...{Wc}It won't open.|We seem to need some kind of key."
+c80b6e7d	{FL10}"This card key should open it."
+187208b2	{FL30}"We should be able to use this card key."
+91a6342b	{FL20}"I think this card key will open it."
+7342e820	{FL34}"This elevator isn't running."
+2d6ae2b0	{FL12}"What the hell? This elevator's not moving at all."
+ca74ddb2	{FL27}"It isn't moving...|The elevator's system seems to be down."
+02d355fd	{FR72}<That's the direct elevator I told you about.>{*}{FL33}"Ngh... If it worked, we'd be at the core in no time..."{*}{FL24}"It can't be helped."
+4fe7a4a5	{FL16}"Damn, if only this thing worked..."
+e0d9bec5	{FL11}"Yes! It's running."{*}{MO}{FR77}<That was quite a detour, wasn't it.>{*}{FL34}"Katsumi Liqueur, the one who wields Grosspolliner..."
+034a3447	{FR76}<Katsumi, just hold on a little longer.>{*}{FL12}"All right! Let's go kick some butt!"
+4e6e36f4	{FL33}"This is..."{*}{MO}{FR79}<Lum Cheng, that's the Cyclotron.>{*}{FL33}"{S4}..."
+cfd0b1b2	{FR79}<283 km across: a giant plant|asleep beneath the capital.>{*}{FL27}{FRZZ}"This is where it gets serious."{*}{FL12}"Hey, Lebia, no point wandering around a place|this huge. Give us the shortest route."
+c4f6e0bf	{FR74}<I've been trying to, but...{>}|{FR76}It's no use! I can't get access!>{*}{FL33}"The enemy got into Logic Space, right?|Wouldn't something like this be easy for them?"
+56aca13d	{FR74}<I suppose so...>{*}{FL16}"Then what do we do?!|We can't just wander around this giant place..."{*}{FR76}<Nami, is there a large entrance nearby?>
+f8fec9d6	{FL25}"Yes, I can see one."{*}{FR76}<There should be a control room behind it.>{*}{FL34}"And we hack in from there?"{*}{FR73}<Exactly.>
+bb29b56c	{FR72}<There's a direct elevator to the core|on the floor you just passed through.>
+16cb1884	{FL33}"That's closer than I thought."
+593a2e2c	{FL10}"All right, looks like we can use this terminal."{*}{MO}{FR77}<Kiddy, can you work it?>{*}{FL10}"Hmmm...{>}{FL15} Hahaha... No clue."{*}{FR72}<Oh, let Lum Cheng or Nami do it.>
+a56f123a	{FL15}"I told you, I'm no good at this..."
+be04b3f4	{FR78}<Kiddy, not that way.>
+f7b58408	{FL30}"Lebia, I've found a terminal."{*}{MO}{FR73}<Well? Can you use it, Lum Cheng?>{*}{FL34}"I'll try."
+229ee7cf	{FR76}<Oh, leave that one running and start that driver.>{*}{FL34}"Okay..."
+66915b95	{FR73}<Good, we're connected!|Now...{wc} switch on the host server next to it.>
+1517b3e5	{FR73}<Lum Cheng, not that way.>{*}{FL32}"S-sorry."
+8656a9c1	{FL20}"Lebia, can you connect?"{*}{MO}{FR72}<One moment...{>} There, connected. Thank you, Nami.>{*}{FL20}"Is there anything else...?"{*}{FR73}<The terminal next to it is the host server.|Could you switch it on?>{*}{FL21}"Yes."
+6db42f7a	{FL20}This isn't the host server Lebia means.
+0be1db2f	{FL10}Hm? The power's off.
+1daf2b7a	{FL10}The display's pitch black.
+f8eb3398	{FL10}"Is this the host server?"
+f57ae665	{MO}{FR73}<Thank you, Kiddy.|I'm into the Cyclotron's subsystem.>
+0807d832	{FL34}Is this terminal switched off...?
+ea3f82d2	{FL33}The screen is completely black.
+80d36a2d	{FL30}"Is this the host server?"
+cd5b717a	{MO}{FR73}<Thank you, Lum Cheng.|I'm into the Cyclotron's subsystem.>
+14e9f314	{FL20}This terminal seems to be switched off.
+2cdd3cd5	{FL25}I wonder what this terminal is for?
+e820c28e	{FL24}"This must be the host server."
+00b1a424	{FR73}<Thank you, Nami.|I'm into the Cyclotron's subsystem.>
+01b23dae	{FL10}"Well, Lebia? Can you work out where we need to go?"{*}{FR73}<Leave it to me.>{*}{FL77}<By the way, Lebia, how did you know|there'd be a terminal here?>
+19d8886d	{FL11}"She's probably peeked at the Cyclotron's data before.|And I bet it wasn't legal."{*}{FR75}<Say what you like. It seems you'd rather explore|this vast maze without a map...>
+4132943a	{FL15}"Uh, no, I didn't mean..."{*}{FL25}"In any case, remembering it after just one look...|That's amazing."
+af8efad1	{FR73}<Thank you, Nami.|I have the Cyclotron's floor plans.>{*}<I'll send them to you now. Check your map viewer.>{*}{FL20}"Understood."
+83ace3e5	{FR74}<I've also found our goal: the central control room.>{*}<Once we're there, we should easily see|what's going on in this Cyclotron.>
+69a717ca	{FL27}"What's the route to the central control room?"
+619ff6b4	{FR74}<Unfortunately, it's not that simple.>{*}{FL25}"What do you mean?"
+ec8b648d	{FR76}<The direct elevator isn't running.>{*}<Someone seems to have rewritten its startup program.|I've been trying to get in,{wf} but it won't let me.>
+b690d420	{FL16}"Hey, hey! You've got to be kidding me.|What do we do..."{*}{FR72}<Let's see...>{*}<For now, we'll have to work the facility's main|computer by hand. It's on the top level.>{*}{FL34}"That's quite a detour."
+d1e01908	{FR72}<I'll open all the bulkheads on this level for now.|The others...{wf} I can't do from here.>
+a56cafc3	{FL16}"Fine. If that's the only way...{>}|Yuki! {wf}Lebia! {wf}Back us up in battle!"{*}{FL79}{FR76}<Roger!>
+0654f7d6	<User recognized. Unlocking>
+74d571ad	<User recognized. Locking>
+ce309323	<Enter password....|{>}Hint: rounds in a Hand Blaster's magazine>
+22728d01	<Enter password....|{>}Hint: small when it rises, large when it sinks>
+587e872a	{FL14}"What the hell's this?"{*}{FR33}"I think it wants us to enter a password."{*}{FL25}"There's a hint. Does anyone know the answer?"
+3a5d1880	{FL33}"Here's another question."{*}{FL25}"We'll have to solve them all."{*}{FR15}"I'm no good at this kind of thing..."
+194db850	{FL34}"I'm not too sure...{>} 16?"{*}<{wf}...{wf}...{wf}...{wf}Error>
+c38c2398	{FL32}"No good. I don't know much about weapons|I don't use..."
+fe894a50	{FL34}"Don't ask me about weapons I don't use..."
+d3cfbb65	{FL11}"Hahaha! Easy, easy! {wf}It's 12!"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+4945db65	{FL11}"That was a piece of cake."{*}{FR75}<Only you could answer|such a violent question on the spot.>
+eef95fcc	{FL28}"Um, I have no idea."
+fedbad65	{FL20}"I think Kiddy would know the answer to this one."
+d2cec14a	{FL20}"You're good at this kind of question, Kiddy."
+f4c85d43	{FL34}"...{wf}...{wf}...{wf}...{wf}...I don't know."
+38b7098a	{FL33}"I see. Small when it rises, large when it sinks..."
+c6a2e144	{FL14}"Huh? Small when it rises, large when it sinks?{>}|Hah, I've got no idea what that means."
+55418c07	{FL12}"I'm bad at riddles like this.|Somebody else take over."
+e8c5f121	{FL14}"Oh, right! The sun..."
+a1df1ce9	{FL20}"The answer is the sun."{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+85da0fae	{FL20}"That was an easy riddle."
+21474f03	For some reason it won't open?
+8c29ca9f	{FL30}"I don't think we can use this terminal."
+03f8df36	{FL16}"No good. This terminal's system has gone haywire."
+6b04b45e	{FL25}"Oh? This terminal doesn't respond at all."
+b43033f8	<Enter password....|{>}Hint: the dessert that was a hit in 1993>
+ea20e6cf	{FL33}"1993...? {wf}That's over thirty years ago! How would I|know that? What kind of password is this?!"{*}{MO}{FR73}<Whoever programmed it was an engineer of that|generation. I think it's rather stylish, you know?>{*}{FL33}"I hate it."
+d29491d0	{FL34}"Anyone who makes a trick like this|is just showing off!"
+6331650d	{FL15}"1993, huh... Hmm, not a clue."
+6ec55bf7	{FL16}"Hmm...{wf} Yuki, do you know?"
+d45608f5	{MO}{FR78}<Let me see... I wasn't born yet either, so...{>}|{FR77}Oh! Isn't it that thing?!>
+19a1cbe5	{FL15}"What 'thing'?"
+94d416bb	{FR78}<"Nata de coco", was it? I'm sure it was called that.>
+36ba1286	{FL15}"What's that? Is that a real thing?"
+07e0bb51	{FR77}<Just try typing it in.>
+ad6e4691	{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+b8458dc4	{FL14}"...Huh.|So there really was a food with a crazy name like that."
+0aabe72e	{FL25}"The dessert that was a hit in 1993...|That's a hard one."
+36c9c814	{FL20}"My mother might know, if I asked her, but..."
+9a901ab3	{FL21}"Now I think of it, I believe my mother|told me about it."
+10b0063d	<Enter password....|{>}Hint: the capacity of a CD-ROM>
+694deeb3	{FL34}"...{wf}...{wf}...{wf}...{wf}..."{*}{MO}{FR73}<Lum Cheng, the answer is 640 MB.>{*}{FL33}"I{wf} knew that. I was just about to type it in."{*}{FR73}<If you say so.>{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+9bed86df	{FL14}"Huh? The capacity of a CD?{>}|{FL16}How should I know, with a medium that old?"
+b1d6d9ea	{FL17}"I told you, I don't know! Quit bugging me!"
+3bf836e2	{FL16}"...Sheesh, how should I know that?"
+5de9f158	{FL25}"Hmm, a CD-ROM? Oh dear..."
+6629d2df	{FL23}"It was the main medium a generation ago.|But I don't know how much it could hold."
+75ac1694	{FL21}(Oh, Lum Cheng...)
+dacd0167	<Enter password....|{>}Hint: the year of the Hong Kong handover>
+43753303	{FL30}"1997."{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>{*}<Level 1 alert has been lifted>
+4846137c	{FL33}"A question like this is an insult."
+73b2140f	{FL15}"Hmm, we learned that in school. 1996, I think?"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password error>
+5a1ea918	{FL17}"Argh! I can't remember!"
+a1ca3c3f	{FL15}"...I thought it was 1996."
+008eb4f1	{FL24}"Hmm, the year Hong Kong was handed over..."
+0a295f52	{FL23}"I'm certain it was before the Silent Crisis...|But when was it?"
+21841b02	{FL21}"Of course.|It's your own country, after all, Lum Cheng."
+9f3d2396	{FL16}{vBK101}{w4}"Damn! It's already starting up..."
+8d973754	{FR27}{vBK102}"We have to stop it, quickly..."
+a8c880ef	{FL35}{vBK103}"Stop it? But how...?|How do you stop something this big?!"
+b9b5582b	{FL13}{vBK104}"Katsumi!!"
+1a4d7f47	{FL23}{vBK105}"Katsumi!!"
+ce7f30c1	{FR60}{vBK106}"Have you come to see the great purpose fulfilled?|Or to walk into my trap?"
+3d88faff	{FL16}{vBK107}"A trap?!"
+055b4129	{FR60}{vBK108}"Yes... This will be your grave...|I'll finish you off right here!!"
+72af493d	{FL16}{vBK109}"Katsumi?! You're going to fight us?!"
+873c4b8f	{FL23}{vBK110}"Katsumi... Please stop!!"
+4e363852	{FR60}{vBK111}"Haaaaaaaaah!!"
+61c09cf7	{FL16}{vBK112}"Damn..."
+55315ec9	{FL23}{vBK113}"I can't fight against Katsumi..."
+7b9e7c86	{FR34}{vBK114}"She's baring her fangs at us.|What else can we do but fight?"
+3376af41	{FL13}{vBK115}"But {Wf}then we'd hurt Katsumi's body!"
+727e5d62	{FR33}{vBK116}"I can't worry about that now! {Wf}Let's go!"
+a65e6d31	{FL35}"No... {Wf}I can't have... {Wf}Zesso can't have lost..."
+cee0fef7	{FL13}"What the hell do we do..."
+95e3616b	{FL23}"Katsumi..."
+a65c8f1d	{FR60}"Heh, I'll finish you off quickly, without any pain...|For old times' sake...!"
+1583b759	{FL52}"Kiddy... Nami... Lum Cheng...|Are you all right?!"
+1f0dd520	{FL54}"K-Katsumi!!"
+b8fc09ea	{FL14}"Yuki!"
+36685359	{FL23}"Lebia!!"
+9c6a0b23	{FLZ-}{FR60}"So the whole gang's here?"
+e44f2119	{FL44}{vBK201}{w4}"Katsumi... It's all right now... It's over...|You don't have to suffer alone anymore..."{*}{vBK202}"The cruel fate... the past you want to forget...|my own weakness..."
+d3d7b29a	{vBK203}"No, it's the same for all of us! We're in this together!!|Katsumi, forgive me for being such a coward...!"{*}{vBK204}"You don't have to suffer for my past!!"
+c01ccc48	{FL47}{vBK205}{wf}"Somehow, we have to remove Katsumi's DHP..."
+f70dfddb	{FR27}{vBK206}"How can we do that?"
+3fadc591	{FL47}{vBK207}"If we could link her to Louie through her ring..."
+010b37c0	{FR16}{vBK208}"And for that we've got to get close to her?|So who's going to bell the cat?"
+8966c59c	{FL52}{vBK209}"Yes... the ring... The ring we all gave you...|Katsumi! Please, wake up!!"
+3dd8c39a	{FR23}{vBK210}"That ring... So much has happened because of it...|But it was a present from all of us."{*}{vBK211}"Katsumi... It made you happy, didn't it..."
+d79c7316	{FL17}{vBK212}"Come back, Katsumi...|Break free of that Lucifer Hawk!"
+837bddbd	{FR03}"...I..."
+24925aa0	{FL11}"Katsumi! Damn it, you had us worried sick!"
+532a2156	{FL51}"Katsumi!"
+c0938f8f	{FL21}"Thank goodness...!"
+bc371e7d	{FR56}"A-are you all right?"
+7c66cddf	{FL35}"My arm's hurt... I can't use Zesso like this... Damn..."
+f5019e77	{FLZ-}{FR61}"{S8}...La...dy... Le...bi...a..."
+073f770b	{FL45}"What's wrong?! Louie?!"
+b0558670	{FLZ-}"This is it... Now I have everything..."
+2fb462b9	{FL49}"We've been had... It stole the data the moment|I lifted Louie's security."
+ab00ec31	{FR03}"What do you mean?"
+bb8dd87a	{FR14}"Lebia?!"
+2f64523f	{FLZ-}{FRZ-}{vLH101}{w4}"The power of Katsumi Liqueur, the key to Nemesis...|The memories of Grosspolliner, thousands of years old..."{*}{vLH102}"And everything that Lebia Maverick knows..."{*}{vLH103}"Yes...|{wf}The mightiest electronic mind, and the mightiest magic,|are mine...!!"
+32b4c600	{FL05}"Wh-what did you say?!"
+83fb0917	All: (screams)!!
+6287488f	{FLZ-}{FRZ-}{vLH201}"Project Gaia... Even Gigelph Liqueur, the legendary|sorcerer, never achieved it..."{*}{vLH202}"But I shall...!"{*}{vLH203}"Yes... I will join Nemesis and the Earth...|and become the ruler of both worlds!"
+46980f22	{FL49}"No...! That was your goal?|That's what you used me for?!"
+507181c9	{FL14}"Hm? Something on the terminal's screen?"{*}{FR33}"...B=BLUE Y=YELLOW?!"{*}{FL25}"What could it be? Does it mean something?"
+527a7519	{FL34}"B=BLUE Y=YELLOW... Is it some kind of code?"
+38bfc981	{FL10}"B=BLUE Y=YELLOW... What's it trying to say?"
+3a319c7c	{FL25}"B=BLUE Y=YELLOW... Is it a riddle?"
+78789e20	<Enter password....|{>}Hint: B + Y = >
+67fdd08c	{FL33}"Huh, B+Y?! What does that mean? Um...{>}|Then, R..."{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password error!>
+faf8d90a	{FL32}"It's no use. I have no idea..."
+ef0586ae	{FL33}"B+Y?! Come to think of it..."{*}{MO}{FR77}<That's it, Lum Cheng! We just saw it somewhere:|B=BLUE Y=YELLOW!>
+4dfa1744	{FL30}"Add blue and yellow together?"
+6c54a47f	{FR73}<Lum Cheng, do you know what color you get|when you mix blue and yellow?>
+222b3c4e	{FL33}"Oh, green! The password is 'G'?!"
+de48ae42	{FL30}"So B and Y were colors..."
+0ca062ff	{FL15}"B+Y, hahaha... I'm really, really bad at math."
+8db155e1	{FL15}"Not{wf}...{wf}...{wf}...a clue."
+8b08e027	{FL14}"...Huh. So it wasn't math."
+4bc9554e	{FL25}"B+Y? Math?? No, I don't think so."
+cbe526f4	{FL27}"B and Y... They probably stand for something,|but I can't think of it..."
+7b709c43	{FL20}"So B stood for blue, and Y for yellow."
+0914652b	<Enter password....|{>}Hint: the special police who fight Lucifer Hawks>
+8e3c3555	{FL30}"I haven't been in Japan long, but even I know that.|{wf}A {wf}M {wf}P"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+ec8227de	{FL30}"That was an awfully simple password."
+584fb736	{FL15}"What a dumb question.|{wf}A {wf}M {wf}P, there. I feel silly even typing it..."{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+bf3059f5	{FL15}"I bet whoever came up with this password never thought|we'd turn up ourselves."
+203191b6	{FL20}"Pfft, any of us could solve this one.|The password is {wf}A {wf}M {wf}P."{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+961cc9bc	{FL20}"They're giving that one away."
+dc47c008	<Enter password....|{>}Hint: the opposite of the Black Tortoise>
+acaecf30	{FL33}"The Black Tortoise... One of the four guardians|of north, south, east and west.{>}|That's all I know."{*}{MO}{FR73}<For someone from abroad, that's plenty.>
+f9a3e8a2	{FL30}"I think Nami knows more about such things."
+3df130e5	{FL30}"The Black Tortoise in the north,|the Red Phoenix in the south..."
+9e0de5d1	{FL11}"Uh, I'm pretty sure the Black Tortoise means west.|So the opposite, on the other side, has to be..."{*}"The Blue Dragon!"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password error!>
+5f7fee57	{FL15}"Huh? Was that wrong?"
+81097ab8	{MO}{FR78}<Kiddy, that's completely wrong.>
+e4f1d8a1	{FL14}"What, Yuki, you know the answer?"
+3d1b3f2e	{FR77}<Oh, Kiddy...|It's on the charms Nami always uses, isn't it?>
+2fc53d30	{FL15}"It is?"
+dbbb0a0f	{FR73}<Kiddy, when this mission is over, why don't you|have some memory added to that head of yours?>
+12f8c550	{FL16}"Shut up!!"
+c65e0ff8	{FL15}"Oh, so the Black Tortoise was north?"{*}{FR73}<Nobody gets that one wrong...>
+3171cbfa	{FL20}"The Black Tortoise is in the north. Its opposite, in the|south, is the Red Phoenix. That's the password."{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+71c27ade	{FL20}"That one was a gift, for me."
+53741864	{MO}{FR76}<Nami, I'll cut the power to this floor's bulkheads from|that terminal. Type in the code I give you.>
+3bef5949	{FL24}"Understood."
+74f1a138	{FR76}<Ready? {wf}ZMX-234HIJ-QXP...>
+435e0944	{FR76}<That should have opened every bulkhead on this floor.>
+105899eb	{FL11}"Thanks, Lebia!"
+f9ccf9e8	{FL30}"Then let's go."
+f630be74	{FL30}"That terminal should have opened every bulkhead|on this floor. We have to move on, quickly."
+b92f0d15	{FL11}"We're done with that terminal. Let's keep going."
+ea31686a	{FL20}Thanks to Lebia, we can reach much more of this floor.|Let's hurry to the top level.
+b6205a7e	<Enter password....|{>}Hint: short when it's high, long when it's low>
+5d2d2fc0	{FL33}"Short when it's high, long when it's low...|What could it be?"
+90d10c83	{FL30}"So the password was 'shadow'...|That was a difficult riddle."
+c957d421	{FL14}"Short when it's high, long when it's low...{>}|{FL15}Argh, I'm no good at riddles like this."
+aa54fc96	{MO}{FR72}<Brain work isn't exactly your field, is it, Kiddy.>
+9046df44	{FL12}"Oh, so you know the answer, Lebia?!"
+06d32754	{FR73}<Yes. {wf}Shall I tell you?>
+15cf4663	{FL16}"Ugh..."
+a8612980	{FL16}"Damn... Who comes up with questions like these?"
+e5fa6ce5	{FL11}"It's always the same with riddles. You hear the answer|and go, 'Oh, is that all?'"{*}{FR77}<It's amazing that somebody could think of it.>{*}{FR73}<Though their thought routines|do seem a little one-sided.>
+d3a6d812	{FL20}"Short when it's high, long when it's low...|That sounds difficult."
+7af0688c	{FL28}"Time... wind... people... It's difficult."
+177adeda	{FL25}"Lebia, do you know the answer to this riddle?"
+29586d07	{MO}{FR73}<Yes. And you should be able to get it, too, Nami.|You solved the password about the sun, after all...
+ddfbd3f5	{FL28}"The sun? {w8}...Sunrise... {w8}sunset... {wf}A shadow?!{>}|Oh, I see! It's your shadow!"{*}"It's short when the sun is high,|and long when the sun is low."
+23b9bf25	{FL14}{FR33}"!!"
+2edc3538	{FL20}"Thank you, Lebia."
+fdac5535	{FR73}<Not at all. You'd have got there|sooner or later, Nami.>
+6c931152	{FR77}<That's amazing, Nami. I had no idea at all.>
+a53413fb	{FL11}"Yeah, me neither, me neither."
+aa89e003	{FR33}(What's with these people...?)
+75ce7e3c	<Enter password....|{>}Hint: something sweet, spicy, bitter and sour>
+011600a8	{FL30}"Is there such a food?"
+5082af6b	{FL33}"So it isn't food?"
+06acaf19	{FL34}"What a stupid answer."
+a594b2a3	{FL10}"Sweet, spicy, bitter and sour, huh...|{>}{FL17}I got it! Youth!!"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password error!>{*}{MO}{FR73}<Hee hee hee... Oh, Kiddy, that's priceless!>{*}{FL12}"Aargh, shut up, shut up!!"
+d349c634	{FL14}"Tch... And I thought that was a pretty good guess."
+e6771198	{FL17}"Aaaargh, there's no such thing!|The answer's 'nothing'! 'Nothing'!"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+7aacffd6	{E1}Obtained "Card Key".{*}{FL12}"Whaaaaaat?!!"
+8841807c	{FL16}"Is this some kinda joke...?"
+56224de2	{FL25}"Something sweet, spicy, bitter and sour...|What could it be?"
+086021fc	{FL22}"I don't think there is such a thing!"
+b320f378	<Enter password....|{>}Hint: Kilimanjaro, Blue Mountain...>
+9b664709	{FL30}"Kilimanjaro, Blue Mountain... Are they places?"
+426de04a	{FL30}"Oh, they're kinds of coffee?"
+3d2ae33a	{FL34}"I hate coffee, though."{*}{FR78}<But it's so good...>
+34bf972a	{FL11}"I drink it all the time at Yuki's place. Kilimanjaro,|Blue Mountain... All that's left is 'Mocha'!"{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+51eeff1d	{FL11}"That one was easy."
+c361bd6c	{FL20}"These are names of coffees, aren't they, Yuki?"{*}{MO}{FR77}<Yes. After Kilimanjaro and Blue Mountain,|it has to be Mocha.>{*}{FLZZ}{FRZZ}<{wf}...{wf}...{wf}...{wf}Password OK!>
+793c89ca	{FL21}"Every coffee you make is delicious, Yuki."{*}{FR73}<Yes. Let's get this case over with, and then|enjoy some of Yuki's coffee in peace.>
+88b15e60	{FL11}"Lebia, looks like we've made it to the main computer."{*}{MO}{FR76}<Roger. I'll start hacking into the main computer now.|Is everyone ready?>{*}{FL30}"Whenever you are."
+b909281b	{FR76}<Kiddy, unlock the security|with the passcode "CYCLO_SEQ".>{*}{FL11}"Okay!"
+69e05ef9	{FR76}<Lum Cheng, bundle all links between the main computer|and the outside with "TO LEBIA".>{*}{FL33}"Y-yes!"
+9d7ca041	{FR76}<Nami! Initialize the devices of the central control room|and enter the new passcode I sent you.>{*}{FL27}"Yes!"
+f137cba3	{FR76}<Yuki! Link Louie to the Simurgh's subsystem.|Once they're linked, pass all control to me.>{*}{FL79}<Right!>{*}{FLZZ}{FR76}<Now then... Here we go!>
+e6f9e0d4	{FR73}<I now control 85% of the Cyclotron's functions.>{*}<Phew. {wf}...It's not perfect, but it should be enough|to start the direct elevator.>
+9e7b0b13	{FL25}"Lebia, I think|the presence of the Lucifer Hawks is gone..."
+3d580179	{FR77}<Louie found several faults in the Cyclotron's data|and optimized it...>
+2f93ecf6	{FR76}<It seems they'd been using those faults as their gate.>
+66e1b766	{FL30}"Does that mean...|there are none of them left in this place?"
+b884c6cc	{FR73}<Yes, more or less.>
+70a6c2e5	{FL12}"All right, no time to lose! Let's head for the core!"
+e8e68c1b	{FL27}{FR34}"Yes!"
+52a2137d	{FL12}Katsumi! We're coming!
+239140c5	{FL34}Katsumi Liqueur... I wonder what she's like?
+84130f47	{FL27}Katsumi, we're coming to save you.|Please wait just a little longer.
+c0eca76e	{FL34}"This place... I feel many of them here!"{ED}
+0de2ab6f	{FR27}"Lum Cheng is right.|There's a great deal of demonic energy|drifting up from below..."{ED}
+a25a95ea	{FL12}"I see. So these tunnels|have turned into a nest of Lucifer Hawks."{ED}
+9064bf2e	{FL16}"This'll be a bit of a pain.|{W8}We'd better stay sharp."{ED}
+9ec01fa1	{FR27}"Yes..."{ED}
+fda5f531	{FL34}"That's the entrance we came in by."
+f8bb2a35	{FL14}"Hey, why would you want to go back?"
+b7d2fb55	{FL24}"We have to hurry to the Cyclotron..."
+977c42fb	{FL30}"This is{S8}...{S1} a floor plan."{ED}
+534d718b	{FL10}"Looks like a plan of this floor."{ED}
+4dfd2747	{FL20}"It's a plan of this floor."{ED}
+4adf3b5b	{FLZ-}{E0}Obtained "Map of Tunnels B1".
+81d5a7c9	{FL33}"There's some kind of special seal on it.|This is outside my field."
+198f3f3a	{FL14}"What the hell...? {Wf}Even I can't open it."
+92a278af	{FL27}"There's a magic seal on this door...|{Wf}I'll undo it!"
+afc12f99	{FL20}"It should open now."
+97452c4e	{FL30}This is{S8}...{S1} a floor plan.{ED}
+fea14f07	{FL10}Looks like a plan of this floor.{ED}
+d3365129	{FL20}It's a plan of this floor.{ED}
+71f38d35	{FLZ-}{E0}Obtained "Map of Tunnels B2".
+3dffd498	{FL33}What...? There's something odd about this wall.
+279099ef	{FL30}I see... A hidden room.
+d73aed69	{FL14}Hm? {Wf}There's a crack in this wall...
+f0264ab1	{FL11}Huh, so that's how it works.
+d8d11382	{FL23}Something feels strange about this part of the wall.
+49f3867d	{FL27}So there was a room hidden here.
+c5c06a5c	{FL92}{E1}Obtained "Talisman of Genbu".
+849c42d6	{FL91}{E1}Obtained "Blast Knuckle".
+5d9301ce	{FL33}It seems to be broken.|Nothing happens when I press the keys.
+b7940d1a	{FL13}There's noise all over the screen... Is it broken?
+8fa15ff8	{FL23}This terminal seems to be out of order.|There's only static on the display...
+894d54b3	{FL30}Oh, a hidden room.
+7ab876dd	{FL11}Heh. That's a kid's trick...
+68ac757b	{FL25}Something feels strange about this part of the wall.
+434f3d94	{FL20}So there was a hidden room.
+e6fd66e0	{FL14}What's this machine for?{W8} Is it even running?
+7f103307	{FL10}What's this machine for? {W8}Is it even running?
+74f346a9	{FL13}What the hell's this machine? {W8}Is it even running?
+dcc413ba	{FL13}What the hell's this machine? {W8}Is it running?
+c6c82506	{FL10}What's this machine for? {W8}Is it even running?
+e7c840c8	{FL33}What kind of machine is this...?
+1c488eff	{FL30}I wonder what kind of machine this is...
+0032d236	{FL23}I'm no good with machines,|apart from the ones at AMP...
+f154ce4a	{FL20}I'm no good with machines,|apart from the ones at AMP...
+f289e846	{FL10}It's a device for summoning demons.
+6e096419	{FL16}It's a device for summoning demons.
+4bae734b	{FL30}Found it! It's a demon summoner.
+6da26569	{FL34}Found it! It's a demon summoner.
+375ff76a	{FL30}Found it! It's a demon summoner.
+ec407179	{FL20}It's a device for summoning demons!
+22f142c8	{FL27}It's a device for summoning demons!
+c3bd4d51	{FL35}Found it! A demon summoner!
+daca52c2	{FL10}Looks like it's stopped.
+140c4dd5	{FL30}It seems to have stopped.
+b57eb81c	{FL30}It seems to have stopped.
+0780d48c	{FL20}It seems to have stopped.
+4a3b73b6	{FL30}It looks like it's stopped.
+b236ff01	{FL20}This one seems to have stopped, too.
+cf98b8e8	{FL10}That should be the last of the demons.
+fb6e36f1	{FL11}That should be the last of the demons.
+d69fe8df	{FL30}So this keeps the demons from appearing.
+88f55a57	{FL20}So no more demons will appear.
+1e5e7fcf	{FL21}So the demons won't appear anymore.
+5edb9c7c	{FL20}So no more demons will appear.
+7d93a2dd	{FL10}This is it! That machine there is a demon summoner.|We can control it from this terminal!
+32eaed3f	{FL16}This is it! This machine's a demon summoner.|We can control it from this terminal!
+8b395343	{FL16}This is it! That machine there is a demon summoner...|We can control it from this terminal!
+54194f0d	{FL10}This is it! That machine there is a demon summoner.|We can control it from this terminal!
+6b6cbd96	{FL10}All right! That's one summoner stopped!{*}There should be a few more of them down here.|Once we stop those, no more demons will appear.
+1f9ace6b	{FL11}All right! That's one summoner stopped!{*}{FL10}There should be a few more of them down here.|Once we stop those, no more demons will appear!
+ea15fdbd	{FL11}All right! That's one summoner stopped!{*}{FL10}There should be a few more of them down here.|Once we stop those, no more demons will appear.
+d1ca81e8	{FL10}All right, that's one summoner stopped.{*}There should be a few more of them down here.|Once we stop those, no more demons will appear.
+fcfafd89	{FL33}This machine seems to control something.
+02c38f12	{FL33}It looks like this machine controls something.
+51b83102	{FL33}This machine seems to be controlling something.
+7fa119b3	{FL30}Something seems to be controlled from this machine.
+b783add8	{FL23}Is this some kind of terminal...?
+32f8c5c2	{FL20}Is this some kind of terminal...?
+1f840d3c	{FL10}So this is the summoner's terminal...
+9f2e6547	{FL10}All right! That's the summoner stopped!
+0661861f	{FL11}All right! That's the summoner stopped!
+faf38898	{FL10}All right, that's the summoner stopped!
+0059d057	{FL33}This is the summoner's terminal!
+b989c3b4	{FL33}This must be the summoner's terminal!
+caf497e3	{FL30}This is the summoner's terminal!
+ec7c1963	{FL30}I stopped the summoner!
+42388d36	{FL30}I've stopped the summoner!
+09d6a93d	{FL27}We have to stop the summoner...
+ebf0931a	{FL20}We have to stop the summoner...
+e9ebf786	{FL20}I've stopped it.
+96c7b03b	{FL10}Looks like that's the last summoner.
+b606319b	{FL11}All right! That should be the end of the demons!
+49edc7e6	{FL11}All right! That should be the end of the demons!
+3019b280	{FL11}All right, that should be the end of the demons!
+10a7802c	{FL30}This seems to be the last summoner!
+a80e2ad4	{FL30}This is the last summoner!
+38a9d798	{FL30}This seems to be the last summoner!
+2e0b7c56	{FL30}It looks like this is the last summoner!
+0fc4003d	{FL34}We did it! Now the demons should stop appearing!
+e31bd7b4	{FL30}We did it! Now the demons should stop appearing!
+2c09de9f	{FL30}We did it! Now the demons should stop appearing!
+e0b41d3c	{FL20}This seems to be the last summoner.
+c177a06e	{FL20}This seems to be the last summoner.
+d08a4693	{FL20}Phew. Now the demons should stop appearing.
+61dbeac5	{FL21}Phew. Now the demons should stop appearing.
+f8bd91bd	{FL10}We're done with this.
+044a3132	{FL10}We're done with this.
+6a107cd2	{FL30}Hmm, so this is what controlled that machine.
+e92c904e	{FL30}Hmm, so this is what controlled that machine.
+23aa63d0	{FL30}I see, so this is what controlled that machine.
+5471e63f	{FL20}Now that I know how to stop it,|I can do the next one, too.
+4721ca08	{FL30}There's no need to use it anymore.
+9509ea2f	{FL30}There's no need to use it anymore.
+16f0a5b5	{FL20}The summoner has stopped,|so there's no need to use this anymore.
+163af433	{FL20}The summoner has stopped,|so there's no need to use this.
+820e23b9	{FL30}There's no need to use it anymore.
+9a182daf	{FL20}The summoner has stopped,|so there's no need to use this anymore.
+8acaadb7	{FL20}The summoner has stopped,|so there's no need to use this.
+f9ec2ec1	{FL11}"This one looks kinda tough...|Don't slow us down, Lum Cheng."{ED}
+f89521f5	{FR30}"Don't worry about me!"{ED}
+afe16e6e	{FL20}"We're counting on you."{ED}
+e69c90d1	{FR31}"...Leave it to me! Let's go, Zesso!"
+7ae206fd	{FLZ-}{E0}Obtained "Map of Tunnels B3".
+d5535a94	{FL34}I wonder what's in the room over there?
+fee01b3a	{FL14}Looks like a dead end...|but something's moving on the other side.
+681a0e9b	{FL27}We can't go any further, it seems, but...|I feel a spiritual power from the room over there.
+1c1c9e32	{FL34}I knew it. This was making the barrier.
+6b72e423	{FL10}The system over there's stopped.
+58ff54b8	{FL27}So that machine was sealing the door below,|both spiritually and mechanically.
+8645043c	{FL33}What...? There's something odd about this wall.
+4812f9df	{FL30}Oh... A hidden room.
+f6ad0a7a	{FL20}So there was a room hidden here.
+a9f26e9f	{FL34}The way's blocked! Can't we get through?!
+d075a1c8	{FL30}Another bulkhead.
+da943d81	{FL33}Another bulkhead.
+4425ea9e	{FL16}A bulkhead, huh... This one's nothing.
+6a9a7e7c	{FL16}Another bulkhead, huh... Leave it to me!
+3b81c567	{FL16}Another bulkhead, huh... That won't stop me!
+26b86c41	{FL15}Huh, that was flimsier than I thought.
+c83cff86	{FL11}All right, let's go!
+6b4e7c77	{FL17}All right, let's go!
+a5f72244	{FL20}It's a bulkhead. Kiddy, can you break it?
+54eb3699	{FL20}Another bulkhead. Kiddy, if you please.
+ab6e2cd9	{FL21}Kiddy, you're on.
+302e3e4f	{FL34}If this machine is the center of it all...|is it what puts the barrier on the door below?
+1ac00f89	{FL16}This thing looks suspicious...|Is it why that huge door downstairs won't open?
+071add52	{FL27}It seems that this machine is sealing the door|downstairs, both mechanically and spiritually.
+db3497c1	{FL34}I'll just stop it! {Wf}Um... this goes like this...
+7b315efb	{FL30}It stopped!|I hope that lifted the barrier downstairs.
+0dd7719c	{FL16}All right! Let's try stopping this system.
+dca98499	{FL11}It stopped! Let's go downstairs and see!
+1c56b45b	{FL23}I'd like to stop this machine, but I don't know how...
+a6604843	{FL30}It seems to have stopped...
+7179b83a	{FL10}The system's down...
+aa0db75e	{FL20}It seems to have stopped now.
+314eb246	{FLZ-}{E0}Obtained "Map of Tunnels B4 and B5".
+5fdfd8ba	{FR34}"There's some kind of huge door."{ED}
+2fd14b5f	{FL27}"There's a Lucifer Hawk... Category 2."{ED}
+be30a964	{FR34}"...So it's guarding the gate.|That means there's something behind it."
+55057fcd	{FL32}"It's sealed by this barrier...|We can't even touch the door like this."
+d7ec5b31	{FL14}"What's with this barrier...?"
+7613c81b	{FL27}"A seal both spiritual and mechanical... A massive one.|The machine that makes it must be somewhere here!"
+504c5a60	{FL30}"The barrier's gone."
+132384f6	{FL11}"Looks like we can get through now."
+077cc8f1	{FL20}"The seal has been lifted."
+bd9155e1	{MO}{FR76}<Listen! Whatever you do, buy us some time!>{*}<To stop the Cyclotron, I'll use the laser cannon|on Donald, up in satellite orbit.>{ED}
+dbdc0411	<But its barrier is bending space around here,|so it'll take time to aim.>{ED}
+02cd4186	<Let's see... {wf}I'll manage it in one minute!>{ED}
+fa7f996b	{FL07}"Understood..."{ED}
+d7ef21b4	{FR79}<With space bent like this, Lebia's "Stosswind"|can't be used to support you in battle.>{ED}
+d70a3aed	{FL20}"What about your support, Yuki?"{ED}
+ec0f29eb	{FR77}<Yes, you can use all of mine.>{ED}
+503c0bf6	{FRZZ}{FL16}"All right, we'll hold out as long as it takes..."{ED}
+86efa33b	{FR27}"Let's do it!"{ED}
+5cc544e6	{FL02}"Everybody, here we go!"
+0699390a	      Let's trash it!!      
+9a16937f	  Whatever it is, come on!  
+5a32fbda	    What is this thing?!    
+722a2dd9	 Th-this is its true form?! 
+08016b3b	   Whoa! What the hell?!    
+8e4aa48d	Restores all allies' FS
+dd6f6ce0	Attack up for one ally
+4cf383f0	Defense up for one ally
+d0f0657c	Damages all enemies
+70c94c4c	Retreat for now
+dc088e3a	Confuses machines
+31b81549	Attack up and FS for one ally
+7a8210f3	Ranged accuracy up for one ally
+c97aae9c	=ＳＩＬＥＮＴ　ＭＯＥＢＩＵＳ
+a6fe23e9	and turn off the power.
+b66645c0	Open the disc cover
+3f5e3d60	  This will overwrite the old   |    data. Is that all right?    
+0145eaab	   Checking the memory card!    |                                |      Please do not remove      |        the memory card!        
+303994f9	        Could not save.         
+ca120bf0	           Saving...            |      Please do not remove      |        the memory card!        
+644a4e19	         Leave the save         |            screen?             
+f23db7c5	         Leave the load         |            screen?             
+19306a16	     No Silent Moebius data     |           was found.           
+c5e75c16	   Not enough free blocks to    |        save to slot 2.         |     Saving takes 1 block.      
+d2045f7d	   Not enough free blocks to    |        save to slot 1.         |     Saving takes 1 block.      
+aa1d43a3	    The Silent Moebius data     |          is damaged.           
+a60d0145	       Formatting failed.       
+6a22a0aa	        The memory card         |       is not formatted.        |         Format it now?         
+758aee28	No memory card inserted
+9073a5ed	: choose a file
+44eb36e7	Save
+fe22aa83	Load
+e3baafbe	Slot 2
+d26279fd	Slot 1
+45c6d306	Slot 1 / Slot 2
+14e6f0c4	Phantom
+ea530eb0	Logic Space
+4981d858	Tunnels B5
+bb53e9c3	Tunnels B4
+9ebbd4df	Tunnels B3
+ff38b159	Tunnels B2
+cebf0dce	Tunnels B1
+e71bbf92	Cyclotron 5
+6bb34a43	Cyclotron 4
+b1bda7fc	Cyclotron 3
+e958e143	Cyclotron 2
+04b5db80	Cyclotron 1
+af2562b6	Apts. 25F
+1ac81263	Apts. 20F
+c5549212	Apts. 15F
+9b1aaec4	Apts. 10F
+3a4ac7cb	Apts. 5F
+77100d01	Apts. 1F
+852e43eb	Unused map 2
+15a47ba0	Akihabara
+64149513	AMP stairs
+37a9a975	Unused map 1
+2c39217d	AMP HQ
+1921803f	This is the end of the demo.||The story goes on in the full game,|on sale November 20.
+a4f12372	*No entry
+0ee882ba	{.}{3}{FL01}Treasure!
+8213f825	{FL16}"What the hell is this place...?"{ED}
